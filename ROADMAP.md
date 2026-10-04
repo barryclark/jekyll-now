@@ -26,12 +26,8 @@ Mejorar la experiencia de lectura y exploración del blog, simplificar su manten
 - Ajustes de legibilidad en títulos, metadatos, párrafos, imágenes, pies de foto y citas.
 - Revisado en el preview móvil: navegación anual, controles de filtro con alturas coherentes, búsqueda con resultados y estado sin resultados.
 - Comprobado que el site público sirve el nuevo archivo y la búsqueda.
-
-## Pendiente inmediato
-
-- Se ha detectado una diferencia de agrupación entre el site público y el build local: ambos tienen 311 entradas, pero en el site público hay 4 en 2012 y 39 en 2013; localmente había 3 y 40. La entrada «2013» tiene fecha `2012-12-31T23:00:00+00:00`, por lo que cambia de año según la zona horaria del servidor.
-- Añadido `timezone: Europe/Madrid` en `_config.yml`. El build local mantiene el agrupamiento 3/40 incluso al ejecutarse con `TZ=UTC`; falta subir este ajuste y comprobar el resultado en GitHub Pages.
-- Revisar las entradas clasificadas en «Altres» y confirmar si las categorías actuales son suficientes.
+- Zona horaria fijada en `Europe/Madrid`; verificado en GitHub Pages que el agrupamiento coincide con el build local (311 entradas: 40 en 2013 y 3 en 2012).
+- Revisadas las 64 entradas que estaban en «Altres»: 18 con temática clara se han asignado a música, tecnología o videojuegos mediante `_data/archive_categories.yml`; las 46 restantes son personales, generales o recopilaciones mixtas y se mantienen en «Altres».
 ## Próximas fases
 
 ### 1. Pulir el lenguaje visual compartido

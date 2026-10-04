@@ -49,6 +49,8 @@ permalink: /blog/
               {% endfor %}
               {% assign archive_categories = archive_categories_raw | split: '|' | uniq %}
               {% if archive_categories == empty %}{% assign archive_categories = 'altres' | split: '|' %}{% endif %}
+              {% assign archive_category_override = site.data.archive_categories[post.url] %}
+              {% if archive_category_override %}{% assign archive_categories = archive_category_override %}{% endif %}
               {% assign archive_reading_time = post.content | strip_html | number_of_words | plus: 199 | divided_by: 200 %}
               {% capture searchable_text %}{{ post.title }} {{ post.description }} {% for tag in post.tags %}{{ tag }} {% endfor %}{% endcapture %}
               <li data-archive-post data-year="{{ year }}" data-categories="{{ archive_categories | join: ' ' }}" data-search="{{ searchable_text | strip_html | normalize_whitespace | escape }}">
