@@ -9,7 +9,8 @@ layout: default
   {%- assign notes = true -%}
 {%- endif -%}
 
-<article class="post container{% if notes %} has-notes{% endif %}">
+{%- comment -%} Optional per-post column width, e.g. `measure: 920px` in front matter. {%- endcomment -%}
+<article class="post container{% if notes %} has-notes{% endif %}"{% if page.measure %} style="--measure: {{ page.measure }}"{% endif %}>
   <div class="post-grid{% if headings >= 2 %} has-toc{% endif %}">
     {%- if headings >= 2 %}
     <details class="toc" open>

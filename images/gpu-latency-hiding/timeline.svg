@@ -1,0 +1,3031 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with matplotlib (https://matplotlib.org/) -->
+<svg height="458.320428pt" version="1.1" viewBox="0 0 856.699687 458.320428" width="856.699687pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+*{stroke-linecap:butt;stroke-linejoin:round;}
+  </style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 458.320428 
+L 856.699687 458.320428 
+L 856.699687 0 
+L 0 0 
+z
+" style="fill:#fcfcfb;"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 60.729688 112.321266 
+L 849.499688 112.321266 
+L 849.499688 36.720393 
+L 60.729688 36.720393 
+z
+" style="fill:#fcfcfb;"/>
+   </g>
+   <g id="BrokenBarHCollection_1">
+    <path clip-path="url(#p06e319d838)" d="M 60.729688 59.164402 
+L 60.729688 42.626711 
+L 66.23171 42.626711 
+L 66.23171 59.164402 
+L 60.729688 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_2">
+    <path clip-path="url(#p06e319d838)" d="M 66.23171 59.164402 
+L 66.23171 42.626711 
+L 99.243848 42.626711 
+L 99.243848 59.164402 
+L 66.23171 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_3">
+    <path clip-path="url(#p06e319d838)" d="M 99.243848 59.164402 
+L 99.243848 42.626711 
+L 110.247893 42.626711 
+L 110.247893 59.164402 
+L 99.243848 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_4">
+    <path clip-path="url(#p06e319d838)" d="M 110.247893 59.164402 
+L 110.247893 42.626711 
+L 143.260031 42.626711 
+L 143.260031 59.164402 
+L 110.247893 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_5">
+    <path clip-path="url(#p06e319d838)" d="M 143.260031 59.164402 
+L 143.260031 42.626711 
+L 154.264076 42.626711 
+L 154.264076 59.164402 
+L 143.260031 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_6">
+    <path clip-path="url(#p06e319d838)" d="M 154.264076 59.164402 
+L 154.264076 42.626711 
+L 187.276214 42.626711 
+L 187.276214 59.164402 
+L 154.264076 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_7">
+    <path clip-path="url(#p06e319d838)" d="M 187.276214 59.164402 
+L 187.276214 42.626711 
+L 198.280259 42.626711 
+L 198.280259 59.164402 
+L 187.276214 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_8">
+    <path clip-path="url(#p06e319d838)" d="M 198.280259 59.164402 
+L 198.280259 42.626711 
+L 231.292397 42.626711 
+L 231.292397 59.164402 
+L 198.280259 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_9">
+    <path clip-path="url(#p06e319d838)" d="M 231.292397 59.164402 
+L 231.292397 42.626711 
+L 242.296443 42.626711 
+L 242.296443 59.164402 
+L 231.292397 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_10">
+    <path clip-path="url(#p06e319d838)" d="M 242.296443 59.164402 
+L 242.296443 42.626711 
+L 275.30858 42.626711 
+L 275.30858 59.164402 
+L 242.296443 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_11">
+    <path clip-path="url(#p06e319d838)" d="M 275.30858 59.164402 
+L 275.30858 42.626711 
+L 286.312626 42.626711 
+L 286.312626 59.164402 
+L 275.30858 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_12">
+    <path clip-path="url(#p06e319d838)" d="M 286.312626 59.164402 
+L 286.312626 42.626711 
+L 319.324763 42.626711 
+L 319.324763 59.164402 
+L 286.312626 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_13">
+    <path clip-path="url(#p06e319d838)" d="M 319.324763 59.164402 
+L 319.324763 42.626711 
+L 330.328809 42.626711 
+L 330.328809 59.164402 
+L 319.324763 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_14">
+    <path clip-path="url(#p06e319d838)" d="M 330.328809 59.164402 
+L 330.328809 42.626711 
+L 363.340946 42.626711 
+L 363.340946 59.164402 
+L 330.328809 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_15">
+    <path clip-path="url(#p06e319d838)" d="M 363.340946 59.164402 
+L 363.340946 42.626711 
+L 374.344992 42.626711 
+L 374.344992 59.164402 
+L 363.340946 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_16">
+    <path clip-path="url(#p06e319d838)" d="M 374.344992 59.164402 
+L 374.344992 42.626711 
+L 407.357129 42.626711 
+L 407.357129 59.164402 
+L 374.344992 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_17">
+    <path clip-path="url(#p06e319d838)" d="M 407.357129 59.164402 
+L 407.357129 42.626711 
+L 418.361175 42.626711 
+L 418.361175 59.164402 
+L 407.357129 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_18">
+    <path clip-path="url(#p06e319d838)" d="M 418.361175 59.164402 
+L 418.361175 42.626711 
+L 451.373312 42.626711 
+L 451.373312 59.164402 
+L 418.361175 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_19">
+    <path clip-path="url(#p06e319d838)" d="M 451.373312 59.164402 
+L 451.373312 42.626711 
+L 462.377358 42.626711 
+L 462.377358 59.164402 
+L 451.373312 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_20">
+    <path clip-path="url(#p06e319d838)" d="M 462.377358 59.164402 
+L 462.377358 42.626711 
+L 495.389495 42.626711 
+L 495.389495 59.164402 
+L 462.377358 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_21">
+    <path clip-path="url(#p06e319d838)" d="M 495.389495 59.164402 
+L 495.389495 42.626711 
+L 506.393541 42.626711 
+L 506.393541 59.164402 
+L 495.389495 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_22">
+    <path clip-path="url(#p06e319d838)" d="M 506.393541 59.164402 
+L 506.393541 42.626711 
+L 539.405678 42.626711 
+L 539.405678 59.164402 
+L 506.393541 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_23">
+    <path clip-path="url(#p06e319d838)" d="M 539.405678 59.164402 
+L 539.405678 42.626711 
+L 550.409724 42.626711 
+L 550.409724 59.164402 
+L 539.405678 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_24">
+    <path clip-path="url(#p06e319d838)" d="M 550.409724 59.164402 
+L 550.409724 42.626711 
+L 583.421861 42.626711 
+L 583.421861 59.164402 
+L 550.409724 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_25">
+    <path clip-path="url(#p06e319d838)" d="M 583.421861 59.164402 
+L 583.421861 42.626711 
+L 594.425907 42.626711 
+L 594.425907 59.164402 
+L 583.421861 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_26">
+    <path clip-path="url(#p06e319d838)" d="M 594.425907 59.164402 
+L 594.425907 42.626711 
+L 627.438044 42.626711 
+L 627.438044 59.164402 
+L 594.425907 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_27">
+    <path clip-path="url(#p06e319d838)" d="M 627.438044 59.164402 
+L 627.438044 42.626711 
+L 638.44209 42.626711 
+L 638.44209 59.164402 
+L 627.438044 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_28">
+    <path clip-path="url(#p06e319d838)" d="M 638.44209 59.164402 
+L 638.44209 42.626711 
+L 671.454227 42.626711 
+L 671.454227 59.164402 
+L 638.44209 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_29">
+    <path clip-path="url(#p06e319d838)" d="M 671.454227 59.164402 
+L 671.454227 42.626711 
+L 682.458273 42.626711 
+L 682.458273 59.164402 
+L 671.454227 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_30">
+    <path clip-path="url(#p06e319d838)" d="M 682.458273 59.164402 
+L 682.458273 42.626711 
+L 715.47041 42.626711 
+L 715.47041 59.164402 
+L 682.458273 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_31">
+    <path clip-path="url(#p06e319d838)" d="M 715.47041 59.164402 
+L 715.47041 42.626711 
+L 726.474456 42.626711 
+L 726.474456 59.164402 
+L 715.47041 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_32">
+    <path clip-path="url(#p06e319d838)" d="M 726.474456 59.164402 
+L 726.474456 42.626711 
+L 759.486593 42.626711 
+L 759.486593 59.164402 
+L 726.474456 59.164402 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_33">
+    <path clip-path="url(#p06e319d838)" d="M 759.486593 59.164402 
+L 759.486593 42.626711 
+L 764.988616 42.626711 
+L 764.988616 59.164402 
+L 759.486593 59.164402 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_34">
+    <path clip-path="url(#p06e319d838)" d="M 60.729688 106.414948 
+L 60.729688 89.877257 
+L 63.480699 89.877257 
+L 63.480699 106.414948 
+L 60.729688 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_35">
+    <path clip-path="url(#p06e319d838)" d="M 63.480699 106.414948 
+L 63.480699 89.877257 
+L 66.23171 89.877257 
+L 66.23171 106.414948 
+L 63.480699 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_36">
+    <path clip-path="url(#p06e319d838)" d="M 99.243848 82.789675 
+L 99.243848 66.251984 
+L 101.994859 66.251984 
+L 101.994859 82.789675 
+L 99.243848 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_37">
+    <path clip-path="url(#p06e319d838)" d="M 101.994859 106.414948 
+L 101.994859 89.877257 
+L 104.745871 89.877257 
+L 104.745871 106.414948 
+L 101.994859 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_38">
+    <path clip-path="url(#p06e319d838)" d="M 104.745871 106.414948 
+L 104.745871 89.877257 
+L 107.496882 89.877257 
+L 107.496882 106.414948 
+L 104.745871 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_39">
+    <path clip-path="url(#p06e319d838)" d="M 107.496882 106.414948 
+L 107.496882 89.877257 
+L 110.247893 89.877257 
+L 110.247893 106.414948 
+L 107.496882 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_40">
+    <path clip-path="url(#p06e319d838)" d="M 143.260031 82.789675 
+L 143.260031 66.251984 
+L 146.011042 66.251984 
+L 146.011042 82.789675 
+L 143.260031 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_41">
+    <path clip-path="url(#p06e319d838)" d="M 146.011042 106.414948 
+L 146.011042 89.877257 
+L 148.762054 89.877257 
+L 148.762054 106.414948 
+L 146.011042 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_42">
+    <path clip-path="url(#p06e319d838)" d="M 148.762054 106.414948 
+L 148.762054 89.877257 
+L 151.513065 89.877257 
+L 151.513065 106.414948 
+L 148.762054 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_43">
+    <path clip-path="url(#p06e319d838)" d="M 151.513065 106.414948 
+L 151.513065 89.877257 
+L 154.264076 89.877257 
+L 154.264076 106.414948 
+L 151.513065 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_44">
+    <path clip-path="url(#p06e319d838)" d="M 187.276214 82.789675 
+L 187.276214 66.251984 
+L 190.027225 66.251984 
+L 190.027225 82.789675 
+L 187.276214 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_45">
+    <path clip-path="url(#p06e319d838)" d="M 190.027225 106.414948 
+L 190.027225 89.877257 
+L 192.778237 89.877257 
+L 192.778237 106.414948 
+L 190.027225 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_46">
+    <path clip-path="url(#p06e319d838)" d="M 192.778237 106.414948 
+L 192.778237 89.877257 
+L 195.529248 89.877257 
+L 195.529248 106.414948 
+L 192.778237 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_47">
+    <path clip-path="url(#p06e319d838)" d="M 195.529248 106.414948 
+L 195.529248 89.877257 
+L 198.280259 89.877257 
+L 198.280259 106.414948 
+L 195.529248 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_48">
+    <path clip-path="url(#p06e319d838)" d="M 231.292397 82.789675 
+L 231.292397 66.251984 
+L 234.043408 66.251984 
+L 234.043408 82.789675 
+L 231.292397 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_49">
+    <path clip-path="url(#p06e319d838)" d="M 234.043408 106.414948 
+L 234.043408 89.877257 
+L 236.79442 89.877257 
+L 236.79442 106.414948 
+L 234.043408 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_50">
+    <path clip-path="url(#p06e319d838)" d="M 236.79442 106.414948 
+L 236.79442 89.877257 
+L 239.545431 89.877257 
+L 239.545431 106.414948 
+L 236.79442 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_51">
+    <path clip-path="url(#p06e319d838)" d="M 239.545431 106.414948 
+L 239.545431 89.877257 
+L 242.296443 89.877257 
+L 242.296443 106.414948 
+L 239.545431 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_52">
+    <path clip-path="url(#p06e319d838)" d="M 275.30858 82.789675 
+L 275.30858 66.251984 
+L 278.059591 66.251984 
+L 278.059591 82.789675 
+L 275.30858 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_53">
+    <path clip-path="url(#p06e319d838)" d="M 278.059591 106.414948 
+L 278.059591 89.877257 
+L 280.810603 89.877257 
+L 280.810603 106.414948 
+L 278.059591 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_54">
+    <path clip-path="url(#p06e319d838)" d="M 280.810603 106.414948 
+L 280.810603 89.877257 
+L 283.561614 89.877257 
+L 283.561614 106.414948 
+L 280.810603 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_55">
+    <path clip-path="url(#p06e319d838)" d="M 283.561614 106.414948 
+L 283.561614 89.877257 
+L 286.312626 89.877257 
+L 286.312626 106.414948 
+L 283.561614 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_56">
+    <path clip-path="url(#p06e319d838)" d="M 319.324763 82.789675 
+L 319.324763 66.251984 
+L 322.075774 66.251984 
+L 322.075774 82.789675 
+L 319.324763 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_57">
+    <path clip-path="url(#p06e319d838)" d="M 322.075774 106.414948 
+L 322.075774 89.877257 
+L 324.826786 89.877257 
+L 324.826786 106.414948 
+L 322.075774 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_58">
+    <path clip-path="url(#p06e319d838)" d="M 324.826786 106.414948 
+L 324.826786 89.877257 
+L 327.577797 89.877257 
+L 327.577797 106.414948 
+L 324.826786 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_59">
+    <path clip-path="url(#p06e319d838)" d="M 327.577797 106.414948 
+L 327.577797 89.877257 
+L 330.328809 89.877257 
+L 330.328809 106.414948 
+L 327.577797 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_60">
+    <path clip-path="url(#p06e319d838)" d="M 363.340946 82.789675 
+L 363.340946 66.251984 
+L 366.091957 66.251984 
+L 366.091957 82.789675 
+L 363.340946 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_61">
+    <path clip-path="url(#p06e319d838)" d="M 366.091957 106.414948 
+L 366.091957 89.877257 
+L 368.842969 89.877257 
+L 368.842969 106.414948 
+L 366.091957 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_62">
+    <path clip-path="url(#p06e319d838)" d="M 368.842969 106.414948 
+L 368.842969 89.877257 
+L 371.59398 89.877257 
+L 371.59398 106.414948 
+L 368.842969 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_63">
+    <path clip-path="url(#p06e319d838)" d="M 371.59398 106.414948 
+L 371.59398 89.877257 
+L 374.344992 89.877257 
+L 374.344992 106.414948 
+L 371.59398 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_64">
+    <path clip-path="url(#p06e319d838)" d="M 407.357129 82.789675 
+L 407.357129 66.251984 
+L 410.10814 66.251984 
+L 410.10814 82.789675 
+L 407.357129 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_65">
+    <path clip-path="url(#p06e319d838)" d="M 410.10814 106.414948 
+L 410.10814 89.877257 
+L 412.859152 89.877257 
+L 412.859152 106.414948 
+L 410.10814 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_66">
+    <path clip-path="url(#p06e319d838)" d="M 412.859152 106.414948 
+L 412.859152 89.877257 
+L 415.610163 89.877257 
+L 415.610163 106.414948 
+L 412.859152 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_67">
+    <path clip-path="url(#p06e319d838)" d="M 415.610163 106.414948 
+L 415.610163 89.877257 
+L 418.361175 89.877257 
+L 418.361175 106.414948 
+L 415.610163 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_68">
+    <path clip-path="url(#p06e319d838)" d="M 451.373312 82.789675 
+L 451.373312 66.251984 
+L 454.124323 66.251984 
+L 454.124323 82.789675 
+L 451.373312 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_69">
+    <path clip-path="url(#p06e319d838)" d="M 454.124323 106.414948 
+L 454.124323 89.877257 
+L 456.875335 89.877257 
+L 456.875335 106.414948 
+L 454.124323 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_70">
+    <path clip-path="url(#p06e319d838)" d="M 456.875335 106.414948 
+L 456.875335 89.877257 
+L 459.626346 89.877257 
+L 459.626346 106.414948 
+L 456.875335 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_71">
+    <path clip-path="url(#p06e319d838)" d="M 459.626346 106.414948 
+L 459.626346 89.877257 
+L 462.377358 89.877257 
+L 462.377358 106.414948 
+L 459.626346 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_72">
+    <path clip-path="url(#p06e319d838)" d="M 495.389495 82.789675 
+L 495.389495 66.251984 
+L 498.140506 66.251984 
+L 498.140506 82.789675 
+L 495.389495 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_73">
+    <path clip-path="url(#p06e319d838)" d="M 498.140506 106.414948 
+L 498.140506 89.877257 
+L 500.891518 89.877257 
+L 500.891518 106.414948 
+L 498.140506 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_74">
+    <path clip-path="url(#p06e319d838)" d="M 500.891518 106.414948 
+L 500.891518 89.877257 
+L 503.642529 89.877257 
+L 503.642529 106.414948 
+L 500.891518 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_75">
+    <path clip-path="url(#p06e319d838)" d="M 503.642529 106.414948 
+L 503.642529 89.877257 
+L 506.393541 89.877257 
+L 506.393541 106.414948 
+L 503.642529 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_76">
+    <path clip-path="url(#p06e319d838)" d="M 539.405678 82.789675 
+L 539.405678 66.251984 
+L 542.156689 66.251984 
+L 542.156689 82.789675 
+L 539.405678 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_77">
+    <path clip-path="url(#p06e319d838)" d="M 542.156689 106.414948 
+L 542.156689 89.877257 
+L 544.907701 89.877257 
+L 544.907701 106.414948 
+L 542.156689 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_78">
+    <path clip-path="url(#p06e319d838)" d="M 544.907701 106.414948 
+L 544.907701 89.877257 
+L 547.658712 89.877257 
+L 547.658712 106.414948 
+L 544.907701 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_79">
+    <path clip-path="url(#p06e319d838)" d="M 547.658712 106.414948 
+L 547.658712 89.877257 
+L 550.409724 89.877257 
+L 550.409724 106.414948 
+L 547.658712 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_80">
+    <path clip-path="url(#p06e319d838)" d="M 583.421861 82.789675 
+L 583.421861 66.251984 
+L 586.172872 66.251984 
+L 586.172872 82.789675 
+L 583.421861 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_81">
+    <path clip-path="url(#p06e319d838)" d="M 586.172872 106.414948 
+L 586.172872 89.877257 
+L 588.923884 89.877257 
+L 588.923884 106.414948 
+L 586.172872 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_82">
+    <path clip-path="url(#p06e319d838)" d="M 588.923884 106.414948 
+L 588.923884 89.877257 
+L 591.674895 89.877257 
+L 591.674895 106.414948 
+L 588.923884 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_83">
+    <path clip-path="url(#p06e319d838)" d="M 591.674895 106.414948 
+L 591.674895 89.877257 
+L 594.425907 89.877257 
+L 594.425907 106.414948 
+L 591.674895 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_84">
+    <path clip-path="url(#p06e319d838)" d="M 627.438044 82.789675 
+L 627.438044 66.251984 
+L 630.189056 66.251984 
+L 630.189056 82.789675 
+L 627.438044 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_85">
+    <path clip-path="url(#p06e319d838)" d="M 630.189056 106.414948 
+L 630.189056 89.877257 
+L 632.940067 89.877257 
+L 632.940067 106.414948 
+L 630.189056 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_86">
+    <path clip-path="url(#p06e319d838)" d="M 632.940067 106.414948 
+L 632.940067 89.877257 
+L 635.691078 89.877257 
+L 635.691078 106.414948 
+L 632.940067 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_87">
+    <path clip-path="url(#p06e319d838)" d="M 635.691078 106.414948 
+L 635.691078 89.877257 
+L 638.44209 89.877257 
+L 638.44209 106.414948 
+L 635.691078 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_88">
+    <path clip-path="url(#p06e319d838)" d="M 671.454227 82.789675 
+L 671.454227 66.251984 
+L 674.205239 66.251984 
+L 674.205239 82.789675 
+L 671.454227 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_89">
+    <path clip-path="url(#p06e319d838)" d="M 674.205239 106.414948 
+L 674.205239 89.877257 
+L 676.95625 89.877257 
+L 676.95625 106.414948 
+L 674.205239 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_90">
+    <path clip-path="url(#p06e319d838)" d="M 676.95625 106.414948 
+L 676.95625 89.877257 
+L 679.707261 89.877257 
+L 679.707261 106.414948 
+L 676.95625 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_91">
+    <path clip-path="url(#p06e319d838)" d="M 679.707261 106.414948 
+L 679.707261 89.877257 
+L 682.458273 89.877257 
+L 682.458273 106.414948 
+L 679.707261 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_92">
+    <path clip-path="url(#p06e319d838)" d="M 715.47041 82.789675 
+L 715.47041 66.251984 
+L 718.221422 66.251984 
+L 718.221422 82.789675 
+L 715.47041 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_93">
+    <path clip-path="url(#p06e319d838)" d="M 718.221422 106.414948 
+L 718.221422 89.877257 
+L 720.972433 89.877257 
+L 720.972433 106.414948 
+L 718.221422 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_94">
+    <path clip-path="url(#p06e319d838)" d="M 720.972433 106.414948 
+L 720.972433 89.877257 
+L 723.723444 89.877257 
+L 723.723444 106.414948 
+L 720.972433 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_95">
+    <path clip-path="url(#p06e319d838)" d="M 723.723444 106.414948 
+L 723.723444 89.877257 
+L 726.474456 89.877257 
+L 726.474456 106.414948 
+L 723.723444 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_96">
+    <path clip-path="url(#p06e319d838)" d="M 759.486593 82.789675 
+L 759.486593 66.251984 
+L 762.237605 66.251984 
+L 762.237605 82.789675 
+L 759.486593 82.789675 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_97">
+    <path clip-path="url(#p06e319d838)" d="M 762.237605 106.414948 
+L 762.237605 89.877257 
+L 764.988616 89.877257 
+L 764.988616 106.414948 
+L 762.237605 106.414948 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path d="M 0 0 
+L 0 3.5 
+" id="m1afbcda2a7" style="stroke:#52514e;stroke-width:0.8;"/>
+      </defs>
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="60.729688" xlink:href="#m1afbcda2a7" y="112.321266"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="198.280259" xlink:href="#m1afbcda2a7" y="112.321266"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="335.830831" xlink:href="#m1afbcda2a7" y="112.321266"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="473.381403" xlink:href="#m1afbcda2a7" y="112.321266"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="610.931975" xlink:href="#m1afbcda2a7" y="112.321266"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="748.482547" xlink:href="#m1afbcda2a7" y="112.321266"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7"/>
+     <g id="text_1">
+      <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:end;" transform="rotate(-0, 57.229688, 54.694776)" x="57.229688" y="54.694776">SG0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8"/>
+     <g id="text_2">
+      <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:end;" transform="rotate(-0, 57.229688, 78.320048)" x="57.229688" y="78.320048">ALU</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9"/>
+     <g id="text_3">
+      <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:end;" transform="rotate(-0, 57.229688, 101.945321)" x="57.229688" y="101.945321">load/store</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <path clip-path="url(#p06e319d838)" d="M 764.988616 112.321266 
+L 764.988616 36.720393 
+" style="fill:none;stroke:#52514e;stroke-dasharray:3,3;stroke-dashoffset:0;"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 60.729688 112.321266 
+L 849.499688 112.321266 
+" style="fill:none;stroke:#52514e;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="text_4">
+    <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 770.490639, 53.378994)" x="770.490639" y="53.378994">done at 256</text>
+   </g>
+   <g id="text_5">
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 60.729688, 30.720393)" x="60.729688" y="30.720393">1 simdgroup, chunk = 512 (16 iterations each): issuing 25% of slots (ALU 6%, load/store 19%)</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_4">
+     <path d="M 512.597344 17.638594 
+L 530.597344 17.638594 
+L 530.597344 11.338594 
+L 512.597344 11.338594 
+z
+" style="fill:#2a78d6;"/>
+    </g>
+    <g id="text_6">
+     <text style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 537.797344, 17.638594)" x="537.797344" y="17.638594">issuing an instruction (color = simdgroup)</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 745.359844 17.638594 
+L 763.359844 17.638594 
+L 763.359844 11.338594 
+L 745.359844 11.338594 
+z
+" style="fill:#e6e5e1;"/>
+    </g>
+    <g id="text_7">
+     <text style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 770.559844, 17.638594)" x="770.559844" y="17.638594">stalled on loads</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 60.729688 241.342431 
+L 849.499688 241.342431 
+L 849.499688 140.541266 
+L 60.729688 140.541266 
+z
+" style="fill:#fcfcfb;"/>
+   </g>
+   <g id="BrokenBarHCollection_98">
+    <path clip-path="url(#p034fa63480)" d="M 60.729688 163.34153 
+L 60.729688 146.541336 
+L 66.23171 146.541336 
+L 66.23171 163.34153 
+L 60.729688 163.34153 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_99">
+    <path clip-path="url(#p034fa63480)" d="M 66.23171 163.34153 
+L 66.23171 146.541336 
+L 99.243848 146.541336 
+L 99.243848 163.34153 
+L 66.23171 163.34153 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_100">
+    <path clip-path="url(#p034fa63480)" d="M 99.243848 163.34153 
+L 99.243848 146.541336 
+L 110.247893 146.541336 
+L 110.247893 163.34153 
+L 99.243848 163.34153 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_101">
+    <path clip-path="url(#p034fa63480)" d="M 110.247893 163.34153 
+L 110.247893 146.541336 
+L 143.260031 146.541336 
+L 143.260031 163.34153 
+L 110.247893 163.34153 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_102">
+    <path clip-path="url(#p034fa63480)" d="M 143.260031 163.34153 
+L 143.260031 146.541336 
+L 154.264076 146.541336 
+L 154.264076 163.34153 
+L 143.260031 163.34153 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_103">
+    <path clip-path="url(#p034fa63480)" d="M 154.264076 163.34153 
+L 154.264076 146.541336 
+L 187.276214 146.541336 
+L 187.276214 163.34153 
+L 154.264076 163.34153 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_104">
+    <path clip-path="url(#p034fa63480)" d="M 187.276214 163.34153 
+L 187.276214 146.541336 
+L 198.280259 146.541336 
+L 198.280259 163.34153 
+L 187.276214 163.34153 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_105">
+    <path clip-path="url(#p034fa63480)" d="M 198.280259 163.34153 
+L 198.280259 146.541336 
+L 231.292397 146.541336 
+L 231.292397 163.34153 
+L 198.280259 163.34153 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_106">
+    <path clip-path="url(#p034fa63480)" d="M 231.292397 163.34153 
+L 231.292397 146.541336 
+L 242.296443 146.541336 
+L 242.296443 163.34153 
+L 231.292397 163.34153 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_107">
+    <path clip-path="url(#p034fa63480)" d="M 242.296443 163.34153 
+L 242.296443 146.541336 
+L 275.30858 146.541336 
+L 275.30858 163.34153 
+L 242.296443 163.34153 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_108">
+    <path clip-path="url(#p034fa63480)" d="M 275.30858 163.34153 
+L 275.30858 146.541336 
+L 286.312626 146.541336 
+L 286.312626 163.34153 
+L 275.30858 163.34153 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_109">
+    <path clip-path="url(#p034fa63480)" d="M 286.312626 163.34153 
+L 286.312626 146.541336 
+L 319.324763 146.541336 
+L 319.324763 163.34153 
+L 286.312626 163.34153 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_110">
+    <path clip-path="url(#p034fa63480)" d="M 319.324763 163.34153 
+L 319.324763 146.541336 
+L 330.328809 146.541336 
+L 330.328809 163.34153 
+L 319.324763 163.34153 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_111">
+    <path clip-path="url(#p034fa63480)" d="M 330.328809 163.34153 
+L 330.328809 146.541336 
+L 363.340946 146.541336 
+L 363.340946 163.34153 
+L 330.328809 163.34153 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_112">
+    <path clip-path="url(#p034fa63480)" d="M 363.340946 163.34153 
+L 363.340946 146.541336 
+L 374.344992 146.541336 
+L 374.344992 163.34153 
+L 363.340946 163.34153 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_113">
+    <path clip-path="url(#p034fa63480)" d="M 374.344992 163.34153 
+L 374.344992 146.541336 
+L 407.357129 146.541336 
+L 407.357129 163.34153 
+L 374.344992 163.34153 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_114">
+    <path clip-path="url(#p034fa63480)" d="M 407.357129 163.34153 
+L 407.357129 146.541336 
+L 412.859152 146.541336 
+L 412.859152 163.34153 
+L 407.357129 163.34153 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_115">
+    <path clip-path="url(#p034fa63480)" d="M 66.23171 187.341807 
+L 66.23171 170.541613 
+L 71.733733 170.541613 
+L 71.733733 187.341807 
+L 66.23171 187.341807 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_116">
+    <path clip-path="url(#p034fa63480)" d="M 71.733733 187.341807 
+L 71.733733 170.541613 
+L 104.745871 170.541613 
+L 104.745871 187.341807 
+L 71.733733 187.341807 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_117">
+    <path clip-path="url(#p034fa63480)" d="M 110.247893 187.341807 
+L 110.247893 170.541613 
+L 121.251939 170.541613 
+L 121.251939 187.341807 
+L 110.247893 187.341807 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_118">
+    <path clip-path="url(#p034fa63480)" d="M 121.251939 187.341807 
+L 121.251939 170.541613 
+L 154.264076 170.541613 
+L 154.264076 187.341807 
+L 121.251939 187.341807 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_119">
+    <path clip-path="url(#p034fa63480)" d="M 154.264076 187.341807 
+L 154.264076 170.541613 
+L 165.268122 170.541613 
+L 165.268122 187.341807 
+L 154.264076 187.341807 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_120">
+    <path clip-path="url(#p034fa63480)" d="M 165.268122 187.341807 
+L 165.268122 170.541613 
+L 198.280259 170.541613 
+L 198.280259 187.341807 
+L 165.268122 187.341807 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_121">
+    <path clip-path="url(#p034fa63480)" d="M 198.280259 187.341807 
+L 198.280259 170.541613 
+L 209.284305 170.541613 
+L 209.284305 187.341807 
+L 198.280259 187.341807 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_122">
+    <path clip-path="url(#p034fa63480)" d="M 209.284305 187.341807 
+L 209.284305 170.541613 
+L 242.296443 170.541613 
+L 242.296443 187.341807 
+L 209.284305 187.341807 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_123">
+    <path clip-path="url(#p034fa63480)" d="M 242.296443 187.341807 
+L 242.296443 170.541613 
+L 253.300488 170.541613 
+L 253.300488 187.341807 
+L 242.296443 187.341807 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_124">
+    <path clip-path="url(#p034fa63480)" d="M 253.300488 187.341807 
+L 253.300488 170.541613 
+L 286.312626 170.541613 
+L 286.312626 187.341807 
+L 253.300488 187.341807 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_125">
+    <path clip-path="url(#p034fa63480)" d="M 286.312626 187.341807 
+L 286.312626 170.541613 
+L 297.316671 170.541613 
+L 297.316671 187.341807 
+L 286.312626 187.341807 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_126">
+    <path clip-path="url(#p034fa63480)" d="M 297.316671 187.341807 
+L 297.316671 170.541613 
+L 330.328809 170.541613 
+L 330.328809 187.341807 
+L 297.316671 187.341807 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_127">
+    <path clip-path="url(#p034fa63480)" d="M 330.328809 187.341807 
+L 330.328809 170.541613 
+L 341.332854 170.541613 
+L 341.332854 187.341807 
+L 330.328809 187.341807 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_128">
+    <path clip-path="url(#p034fa63480)" d="M 341.332854 187.341807 
+L 341.332854 170.541613 
+L 374.344992 170.541613 
+L 374.344992 187.341807 
+L 341.332854 187.341807 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_129">
+    <path clip-path="url(#p034fa63480)" d="M 374.344992 187.341807 
+L 374.344992 170.541613 
+L 385.349037 170.541613 
+L 385.349037 187.341807 
+L 374.344992 187.341807 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_130">
+    <path clip-path="url(#p034fa63480)" d="M 385.349037 187.341807 
+L 385.349037 170.541613 
+L 418.361175 170.541613 
+L 418.361175 187.341807 
+L 385.349037 187.341807 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_131">
+    <path clip-path="url(#p034fa63480)" d="M 418.361175 187.341807 
+L 418.361175 170.541613 
+L 423.863198 170.541613 
+L 423.863198 187.341807 
+L 418.361175 187.341807 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_132">
+    <path clip-path="url(#p034fa63480)" d="M 60.729688 235.342362 
+L 60.729688 218.542167 
+L 63.480699 218.542167 
+L 63.480699 235.342362 
+L 60.729688 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_133">
+    <path clip-path="url(#p034fa63480)" d="M 63.480699 235.342362 
+L 63.480699 218.542167 
+L 66.23171 218.542167 
+L 66.23171 235.342362 
+L 63.480699 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_134">
+    <path clip-path="url(#p034fa63480)" d="M 66.23171 235.342362 
+L 66.23171 218.542167 
+L 68.982722 218.542167 
+L 68.982722 235.342362 
+L 66.23171 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_135">
+    <path clip-path="url(#p034fa63480)" d="M 68.982722 235.342362 
+L 68.982722 218.542167 
+L 71.733733 218.542167 
+L 71.733733 235.342362 
+L 68.982722 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_136">
+    <path clip-path="url(#p034fa63480)" d="M 99.243848 211.342084 
+L 99.243848 194.54189 
+L 101.994859 194.54189 
+L 101.994859 211.342084 
+L 99.243848 211.342084 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_137">
+    <path clip-path="url(#p034fa63480)" d="M 101.994859 235.342362 
+L 101.994859 218.542167 
+L 104.745871 218.542167 
+L 104.745871 235.342362 
+L 101.994859 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_138">
+    <path clip-path="url(#p034fa63480)" d="M 104.745871 235.342362 
+L 104.745871 218.542167 
+L 107.496882 218.542167 
+L 107.496882 235.342362 
+L 104.745871 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_139">
+    <path clip-path="url(#p034fa63480)" d="M 107.496882 235.342362 
+L 107.496882 218.542167 
+L 110.247893 218.542167 
+L 110.247893 235.342362 
+L 107.496882 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_140">
+    <path clip-path="url(#p034fa63480)" d="M 110.247893 211.342084 
+L 110.247893 194.54189 
+L 112.998905 194.54189 
+L 112.998905 211.342084 
+L 110.247893 211.342084 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_141">
+    <path clip-path="url(#p034fa63480)" d="M 112.998905 235.342362 
+L 112.998905 218.542167 
+L 115.749916 218.542167 
+L 115.749916 235.342362 
+L 112.998905 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_142">
+    <path clip-path="url(#p034fa63480)" d="M 115.749916 235.342362 
+L 115.749916 218.542167 
+L 118.500928 218.542167 
+L 118.500928 235.342362 
+L 115.749916 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_143">
+    <path clip-path="url(#p034fa63480)" d="M 118.500928 235.342362 
+L 118.500928 218.542167 
+L 121.251939 218.542167 
+L 121.251939 235.342362 
+L 118.500928 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_144">
+    <path clip-path="url(#p034fa63480)" d="M 143.260031 211.342084 
+L 143.260031 194.54189 
+L 146.011042 194.54189 
+L 146.011042 211.342084 
+L 143.260031 211.342084 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_145">
+    <path clip-path="url(#p034fa63480)" d="M 146.011042 235.342362 
+L 146.011042 218.542167 
+L 148.762054 218.542167 
+L 148.762054 235.342362 
+L 146.011042 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_146">
+    <path clip-path="url(#p034fa63480)" d="M 148.762054 235.342362 
+L 148.762054 218.542167 
+L 151.513065 218.542167 
+L 151.513065 235.342362 
+L 148.762054 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_147">
+    <path clip-path="url(#p034fa63480)" d="M 151.513065 235.342362 
+L 151.513065 218.542167 
+L 154.264076 218.542167 
+L 154.264076 235.342362 
+L 151.513065 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_148">
+    <path clip-path="url(#p034fa63480)" d="M 154.264076 211.342084 
+L 154.264076 194.54189 
+L 157.015088 194.54189 
+L 157.015088 211.342084 
+L 154.264076 211.342084 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_149">
+    <path clip-path="url(#p034fa63480)" d="M 157.015088 235.342362 
+L 157.015088 218.542167 
+L 159.766099 218.542167 
+L 159.766099 235.342362 
+L 157.015088 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_150">
+    <path clip-path="url(#p034fa63480)" d="M 159.766099 235.342362 
+L 159.766099 218.542167 
+L 162.517111 218.542167 
+L 162.517111 235.342362 
+L 159.766099 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_151">
+    <path clip-path="url(#p034fa63480)" d="M 162.517111 235.342362 
+L 162.517111 218.542167 
+L 165.268122 218.542167 
+L 165.268122 235.342362 
+L 162.517111 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_152">
+    <path clip-path="url(#p034fa63480)" d="M 187.276214 211.342084 
+L 187.276214 194.54189 
+L 190.027225 194.54189 
+L 190.027225 211.342084 
+L 187.276214 211.342084 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_153">
+    <path clip-path="url(#p034fa63480)" d="M 190.027225 235.342362 
+L 190.027225 218.542167 
+L 192.778237 218.542167 
+L 192.778237 235.342362 
+L 190.027225 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_154">
+    <path clip-path="url(#p034fa63480)" d="M 192.778237 235.342362 
+L 192.778237 218.542167 
+L 195.529248 218.542167 
+L 195.529248 235.342362 
+L 192.778237 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_155">
+    <path clip-path="url(#p034fa63480)" d="M 195.529248 235.342362 
+L 195.529248 218.542167 
+L 198.280259 218.542167 
+L 198.280259 235.342362 
+L 195.529248 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_156">
+    <path clip-path="url(#p034fa63480)" d="M 198.280259 211.342084 
+L 198.280259 194.54189 
+L 201.031271 194.54189 
+L 201.031271 211.342084 
+L 198.280259 211.342084 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_157">
+    <path clip-path="url(#p034fa63480)" d="M 201.031271 235.342362 
+L 201.031271 218.542167 
+L 203.782282 218.542167 
+L 203.782282 235.342362 
+L 201.031271 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_158">
+    <path clip-path="url(#p034fa63480)" d="M 203.782282 235.342362 
+L 203.782282 218.542167 
+L 206.533294 218.542167 
+L 206.533294 235.342362 
+L 203.782282 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_159">
+    <path clip-path="url(#p034fa63480)" d="M 206.533294 235.342362 
+L 206.533294 218.542167 
+L 209.284305 218.542167 
+L 209.284305 235.342362 
+L 206.533294 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_160">
+    <path clip-path="url(#p034fa63480)" d="M 231.292397 211.342084 
+L 231.292397 194.54189 
+L 234.043408 194.54189 
+L 234.043408 211.342084 
+L 231.292397 211.342084 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_161">
+    <path clip-path="url(#p034fa63480)" d="M 234.043408 235.342362 
+L 234.043408 218.542167 
+L 236.79442 218.542167 
+L 236.79442 235.342362 
+L 234.043408 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_162">
+    <path clip-path="url(#p034fa63480)" d="M 236.79442 235.342362 
+L 236.79442 218.542167 
+L 239.545431 218.542167 
+L 239.545431 235.342362 
+L 236.79442 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_163">
+    <path clip-path="url(#p034fa63480)" d="M 239.545431 235.342362 
+L 239.545431 218.542167 
+L 242.296443 218.542167 
+L 242.296443 235.342362 
+L 239.545431 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_164">
+    <path clip-path="url(#p034fa63480)" d="M 242.296443 211.342084 
+L 242.296443 194.54189 
+L 245.047454 194.54189 
+L 245.047454 211.342084 
+L 242.296443 211.342084 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_165">
+    <path clip-path="url(#p034fa63480)" d="M 245.047454 235.342362 
+L 245.047454 218.542167 
+L 247.798465 218.542167 
+L 247.798465 235.342362 
+L 245.047454 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_166">
+    <path clip-path="url(#p034fa63480)" d="M 247.798465 235.342362 
+L 247.798465 218.542167 
+L 250.549477 218.542167 
+L 250.549477 235.342362 
+L 247.798465 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_167">
+    <path clip-path="url(#p034fa63480)" d="M 250.549477 235.342362 
+L 250.549477 218.542167 
+L 253.300488 218.542167 
+L 253.300488 235.342362 
+L 250.549477 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_168">
+    <path clip-path="url(#p034fa63480)" d="M 275.30858 211.342084 
+L 275.30858 194.54189 
+L 278.059591 194.54189 
+L 278.059591 211.342084 
+L 275.30858 211.342084 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_169">
+    <path clip-path="url(#p034fa63480)" d="M 278.059591 235.342362 
+L 278.059591 218.542167 
+L 280.810603 218.542167 
+L 280.810603 235.342362 
+L 278.059591 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_170">
+    <path clip-path="url(#p034fa63480)" d="M 280.810603 235.342362 
+L 280.810603 218.542167 
+L 283.561614 218.542167 
+L 283.561614 235.342362 
+L 280.810603 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_171">
+    <path clip-path="url(#p034fa63480)" d="M 283.561614 235.342362 
+L 283.561614 218.542167 
+L 286.312626 218.542167 
+L 286.312626 235.342362 
+L 283.561614 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_172">
+    <path clip-path="url(#p034fa63480)" d="M 286.312626 211.342084 
+L 286.312626 194.54189 
+L 289.063637 194.54189 
+L 289.063637 211.342084 
+L 286.312626 211.342084 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_173">
+    <path clip-path="url(#p034fa63480)" d="M 289.063637 235.342362 
+L 289.063637 218.542167 
+L 291.814648 218.542167 
+L 291.814648 235.342362 
+L 289.063637 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_174">
+    <path clip-path="url(#p034fa63480)" d="M 291.814648 235.342362 
+L 291.814648 218.542167 
+L 294.56566 218.542167 
+L 294.56566 235.342362 
+L 291.814648 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_175">
+    <path clip-path="url(#p034fa63480)" d="M 294.56566 235.342362 
+L 294.56566 218.542167 
+L 297.316671 218.542167 
+L 297.316671 235.342362 
+L 294.56566 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_176">
+    <path clip-path="url(#p034fa63480)" d="M 319.324763 211.342084 
+L 319.324763 194.54189 
+L 322.075774 194.54189 
+L 322.075774 211.342084 
+L 319.324763 211.342084 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_177">
+    <path clip-path="url(#p034fa63480)" d="M 322.075774 235.342362 
+L 322.075774 218.542167 
+L 324.826786 218.542167 
+L 324.826786 235.342362 
+L 322.075774 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_178">
+    <path clip-path="url(#p034fa63480)" d="M 324.826786 235.342362 
+L 324.826786 218.542167 
+L 327.577797 218.542167 
+L 327.577797 235.342362 
+L 324.826786 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_179">
+    <path clip-path="url(#p034fa63480)" d="M 327.577797 235.342362 
+L 327.577797 218.542167 
+L 330.328809 218.542167 
+L 330.328809 235.342362 
+L 327.577797 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_180">
+    <path clip-path="url(#p034fa63480)" d="M 330.328809 211.342084 
+L 330.328809 194.54189 
+L 333.07982 194.54189 
+L 333.07982 211.342084 
+L 330.328809 211.342084 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_181">
+    <path clip-path="url(#p034fa63480)" d="M 333.07982 235.342362 
+L 333.07982 218.542167 
+L 335.830831 218.542167 
+L 335.830831 235.342362 
+L 333.07982 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_182">
+    <path clip-path="url(#p034fa63480)" d="M 335.830831 235.342362 
+L 335.830831 218.542167 
+L 338.581843 218.542167 
+L 338.581843 235.342362 
+L 335.830831 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_183">
+    <path clip-path="url(#p034fa63480)" d="M 338.581843 235.342362 
+L 338.581843 218.542167 
+L 341.332854 218.542167 
+L 341.332854 235.342362 
+L 338.581843 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_184">
+    <path clip-path="url(#p034fa63480)" d="M 363.340946 211.342084 
+L 363.340946 194.54189 
+L 366.091957 194.54189 
+L 366.091957 211.342084 
+L 363.340946 211.342084 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_185">
+    <path clip-path="url(#p034fa63480)" d="M 366.091957 235.342362 
+L 366.091957 218.542167 
+L 368.842969 218.542167 
+L 368.842969 235.342362 
+L 366.091957 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_186">
+    <path clip-path="url(#p034fa63480)" d="M 368.842969 235.342362 
+L 368.842969 218.542167 
+L 371.59398 218.542167 
+L 371.59398 235.342362 
+L 368.842969 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_187">
+    <path clip-path="url(#p034fa63480)" d="M 371.59398 235.342362 
+L 371.59398 218.542167 
+L 374.344992 218.542167 
+L 374.344992 235.342362 
+L 371.59398 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_188">
+    <path clip-path="url(#p034fa63480)" d="M 374.344992 211.342084 
+L 374.344992 194.54189 
+L 377.096003 194.54189 
+L 377.096003 211.342084 
+L 374.344992 211.342084 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_189">
+    <path clip-path="url(#p034fa63480)" d="M 377.096003 235.342362 
+L 377.096003 218.542167 
+L 379.847015 218.542167 
+L 379.847015 235.342362 
+L 377.096003 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_190">
+    <path clip-path="url(#p034fa63480)" d="M 379.847015 235.342362 
+L 379.847015 218.542167 
+L 382.598026 218.542167 
+L 382.598026 235.342362 
+L 379.847015 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_191">
+    <path clip-path="url(#p034fa63480)" d="M 382.598026 235.342362 
+L 382.598026 218.542167 
+L 385.349037 218.542167 
+L 385.349037 235.342362 
+L 382.598026 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_192">
+    <path clip-path="url(#p034fa63480)" d="M 407.357129 211.342084 
+L 407.357129 194.54189 
+L 410.10814 194.54189 
+L 410.10814 211.342084 
+L 407.357129 211.342084 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_193">
+    <path clip-path="url(#p034fa63480)" d="M 410.10814 235.342362 
+L 410.10814 218.542167 
+L 412.859152 218.542167 
+L 412.859152 235.342362 
+L 410.10814 235.342362 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_194">
+    <path clip-path="url(#p034fa63480)" d="M 418.361175 211.342084 
+L 418.361175 194.54189 
+L 421.112186 194.54189 
+L 421.112186 211.342084 
+L 418.361175 211.342084 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_195">
+    <path clip-path="url(#p034fa63480)" d="M 421.112186 235.342362 
+L 421.112186 218.542167 
+L 423.863198 218.542167 
+L 423.863198 235.342362 
+L 421.112186 235.342362 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_7">
+     <g id="line2d_11">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="60.729688" xlink:href="#m1afbcda2a7" y="241.342431"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_12">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="198.280259" xlink:href="#m1afbcda2a7" y="241.342431"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_13">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="335.830831" xlink:href="#m1afbcda2a7" y="241.342431"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_14">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="473.381403" xlink:href="#m1afbcda2a7" y="241.342431"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_15">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="610.931975" xlink:href="#m1afbcda2a7" y="241.342431"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_16">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="748.482547" xlink:href="#m1afbcda2a7" y="241.342431"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_17"/>
+     <g id="text_8">
+      <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:end;" transform="rotate(-0, 57.229688, 158.740651)" x="57.229688" y="158.740651">SG0</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_18"/>
+     <g id="text_9">
+      <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:end;" transform="rotate(-0, 57.229688, 182.740929)" x="57.229688" y="182.740929">SG1</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_19"/>
+     <g id="text_10">
+      <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:end;" transform="rotate(-0, 57.229688, 206.741206)" x="57.229688" y="206.741206">ALU</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_20"/>
+     <g id="text_11">
+      <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:end;" transform="rotate(-0, 57.229688, 230.741483)" x="57.229688" y="230.741483">load/store</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <path clip-path="url(#p034fa63480)" d="M 423.863198 241.342431 
+L 423.863198 140.541266 
+" style="fill:none;stroke:#52514e;stroke-dasharray:3,3;stroke-dashoffset:0;"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 60.729688 241.342431 
+L 849.499688 241.342431 
+" style="fill:none;stroke:#52514e;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="text_12">
+    <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 429.36522, 157.42487)" x="429.36522" y="157.42487">done at 132</text>
+   </g>
+   <g id="text_13">
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 60.729688, 134.541266)" x="60.729688" y="134.541266">2 simdgroups, chunk = 256 (8 iterations each): issuing 48% of slots (ALU 12%, load/store 36%)</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_8">
+    <path d="M 60.729688 420.764178 
+L 849.499688 420.764178 
+L 849.499688 269.562431 
+L 60.729688 269.562431 
+z
+" style="fill:#fcfcfb;"/>
+   </g>
+   <g id="BrokenBarHCollection_196">
+    <path clip-path="url(#p0bcf983b8f)" d="M 60.729688 292.73044 
+L 60.729688 275.659276 
+L 66.23171 275.659276 
+L 66.23171 292.73044 
+L 60.729688 292.73044 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_197">
+    <path clip-path="url(#p0bcf983b8f)" d="M 66.23171 292.73044 
+L 66.23171 275.659276 
+L 99.243848 275.659276 
+L 99.243848 292.73044 
+L 66.23171 292.73044 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_198">
+    <path clip-path="url(#p0bcf983b8f)" d="M 99.243848 292.73044 
+L 99.243848 275.659276 
+L 110.247893 275.659276 
+L 110.247893 292.73044 
+L 99.243848 292.73044 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_199">
+    <path clip-path="url(#p0bcf983b8f)" d="M 110.247893 292.73044 
+L 110.247893 275.659276 
+L 143.260031 275.659276 
+L 143.260031 292.73044 
+L 110.247893 292.73044 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_200">
+    <path clip-path="url(#p0bcf983b8f)" d="M 143.260031 292.73044 
+L 143.260031 275.659276 
+L 154.264076 275.659276 
+L 154.264076 292.73044 
+L 143.260031 292.73044 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_201">
+    <path clip-path="url(#p0bcf983b8f)" d="M 154.264076 292.73044 
+L 154.264076 275.659276 
+L 187.276214 275.659276 
+L 187.276214 292.73044 
+L 154.264076 292.73044 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_202">
+    <path clip-path="url(#p0bcf983b8f)" d="M 187.276214 292.73044 
+L 187.276214 275.659276 
+L 198.280259 275.659276 
+L 198.280259 292.73044 
+L 187.276214 292.73044 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_203">
+    <path clip-path="url(#p0bcf983b8f)" d="M 198.280259 292.73044 
+L 198.280259 275.659276 
+L 231.292397 275.659276 
+L 231.292397 292.73044 
+L 198.280259 292.73044 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_204">
+    <path clip-path="url(#p0bcf983b8f)" d="M 231.292397 292.73044 
+L 231.292397 275.659276 
+L 236.79442 275.659276 
+L 236.79442 292.73044 
+L 231.292397 292.73044 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_205">
+    <path clip-path="url(#p0bcf983b8f)" d="M 66.23171 317.117819 
+L 66.23171 300.046654 
+L 71.733733 300.046654 
+L 71.733733 317.117819 
+L 66.23171 317.117819 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_206">
+    <path clip-path="url(#p0bcf983b8f)" d="M 71.733733 317.117819 
+L 71.733733 300.046654 
+L 104.745871 300.046654 
+L 104.745871 317.117819 
+L 71.733733 317.117819 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_207">
+    <path clip-path="url(#p0bcf983b8f)" d="M 110.247893 317.117819 
+L 110.247893 300.046654 
+L 121.251939 300.046654 
+L 121.251939 317.117819 
+L 110.247893 317.117819 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_208">
+    <path clip-path="url(#p0bcf983b8f)" d="M 121.251939 317.117819 
+L 121.251939 300.046654 
+L 154.264076 300.046654 
+L 154.264076 317.117819 
+L 121.251939 317.117819 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_209">
+    <path clip-path="url(#p0bcf983b8f)" d="M 154.264076 317.117819 
+L 154.264076 300.046654 
+L 165.268122 300.046654 
+L 165.268122 317.117819 
+L 154.264076 317.117819 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_210">
+    <path clip-path="url(#p0bcf983b8f)" d="M 165.268122 317.117819 
+L 165.268122 300.046654 
+L 198.280259 300.046654 
+L 198.280259 317.117819 
+L 165.268122 317.117819 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_211">
+    <path clip-path="url(#p0bcf983b8f)" d="M 198.280259 317.117819 
+L 198.280259 300.046654 
+L 209.284305 300.046654 
+L 209.284305 317.117819 
+L 198.280259 317.117819 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_212">
+    <path clip-path="url(#p0bcf983b8f)" d="M 209.284305 317.117819 
+L 209.284305 300.046654 
+L 242.296443 300.046654 
+L 242.296443 317.117819 
+L 209.284305 317.117819 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_213">
+    <path clip-path="url(#p0bcf983b8f)" d="M 242.296443 317.117819 
+L 242.296443 300.046654 
+L 247.798465 300.046654 
+L 247.798465 317.117819 
+L 242.296443 317.117819 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_214">
+    <path clip-path="url(#p0bcf983b8f)" d="M 71.733733 341.505197 
+L 71.733733 324.434033 
+L 77.235756 324.434033 
+L 77.235756 341.505197 
+L 71.733733 341.505197 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_215">
+    <path clip-path="url(#p0bcf983b8f)" d="M 77.235756 341.505197 
+L 77.235756 324.434033 
+L 110.247893 324.434033 
+L 110.247893 341.505197 
+L 77.235756 341.505197 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_216">
+    <path clip-path="url(#p0bcf983b8f)" d="M 121.251939 341.505197 
+L 121.251939 324.434033 
+L 132.255985 324.434033 
+L 132.255985 341.505197 
+L 121.251939 341.505197 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_217">
+    <path clip-path="url(#p0bcf983b8f)" d="M 132.255985 341.505197 
+L 132.255985 324.434033 
+L 165.268122 324.434033 
+L 165.268122 341.505197 
+L 132.255985 341.505197 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_218">
+    <path clip-path="url(#p0bcf983b8f)" d="M 165.268122 341.505197 
+L 165.268122 324.434033 
+L 176.272168 324.434033 
+L 176.272168 341.505197 
+L 165.268122 341.505197 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_219">
+    <path clip-path="url(#p0bcf983b8f)" d="M 176.272168 341.505197 
+L 176.272168 324.434033 
+L 209.284305 324.434033 
+L 209.284305 341.505197 
+L 176.272168 341.505197 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_220">
+    <path clip-path="url(#p0bcf983b8f)" d="M 209.284305 341.505197 
+L 209.284305 324.434033 
+L 220.288351 324.434033 
+L 220.288351 341.505197 
+L 209.284305 341.505197 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_221">
+    <path clip-path="url(#p0bcf983b8f)" d="M 220.288351 341.505197 
+L 220.288351 324.434033 
+L 253.300488 324.434033 
+L 253.300488 341.505197 
+L 220.288351 341.505197 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_222">
+    <path clip-path="url(#p0bcf983b8f)" d="M 253.300488 341.505197 
+L 253.300488 324.434033 
+L 258.802511 324.434033 
+L 258.802511 341.505197 
+L 253.300488 341.505197 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_223">
+    <path clip-path="url(#p0bcf983b8f)" d="M 77.235756 365.892576 
+L 77.235756 348.821411 
+L 82.737779 348.821411 
+L 82.737779 365.892576 
+L 77.235756 365.892576 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_224">
+    <path clip-path="url(#p0bcf983b8f)" d="M 82.737779 365.892576 
+L 82.737779 348.821411 
+L 115.749916 348.821411 
+L 115.749916 365.892576 
+L 82.737779 365.892576 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_225">
+    <path clip-path="url(#p0bcf983b8f)" d="M 132.255985 365.892576 
+L 132.255985 348.821411 
+L 143.260031 348.821411 
+L 143.260031 365.892576 
+L 132.255985 365.892576 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_226">
+    <path clip-path="url(#p0bcf983b8f)" d="M 143.260031 365.892576 
+L 143.260031 348.821411 
+L 176.272168 348.821411 
+L 176.272168 365.892576 
+L 143.260031 365.892576 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_227">
+    <path clip-path="url(#p0bcf983b8f)" d="M 176.272168 365.892576 
+L 176.272168 348.821411 
+L 187.276214 348.821411 
+L 187.276214 365.892576 
+L 176.272168 365.892576 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_228">
+    <path clip-path="url(#p0bcf983b8f)" d="M 187.276214 365.892576 
+L 187.276214 348.821411 
+L 220.288351 348.821411 
+L 220.288351 365.892576 
+L 187.276214 365.892576 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_229">
+    <path clip-path="url(#p0bcf983b8f)" d="M 220.288351 365.892576 
+L 220.288351 348.821411 
+L 231.292397 348.821411 
+L 231.292397 365.892576 
+L 220.288351 365.892576 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_230">
+    <path clip-path="url(#p0bcf983b8f)" d="M 231.292397 365.892576 
+L 231.292397 348.821411 
+L 264.304534 348.821411 
+L 264.304534 365.892576 
+L 231.292397 365.892576 
+z
+" style="fill:#e6e5e1;"/>
+   </g>
+   <g id="BrokenBarHCollection_231">
+    <path clip-path="url(#p0bcf983b8f)" d="M 264.304534 365.892576 
+L 264.304534 348.821411 
+L 269.806557 348.821411 
+L 269.806557 365.892576 
+L 264.304534 365.892576 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_232">
+    <path clip-path="url(#p0bcf983b8f)" d="M 60.729688 414.667333 
+L 60.729688 397.596168 
+L 63.480699 397.596168 
+L 63.480699 414.667333 
+L 60.729688 414.667333 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_233">
+    <path clip-path="url(#p0bcf983b8f)" d="M 63.480699 414.667333 
+L 63.480699 397.596168 
+L 66.23171 397.596168 
+L 66.23171 414.667333 
+L 63.480699 414.667333 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_234">
+    <path clip-path="url(#p0bcf983b8f)" d="M 66.23171 414.667333 
+L 66.23171 397.596168 
+L 68.982722 397.596168 
+L 68.982722 414.667333 
+L 66.23171 414.667333 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_235">
+    <path clip-path="url(#p0bcf983b8f)" d="M 68.982722 414.667333 
+L 68.982722 397.596168 
+L 71.733733 397.596168 
+L 71.733733 414.667333 
+L 68.982722 414.667333 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_236">
+    <path clip-path="url(#p0bcf983b8f)" d="M 71.733733 414.667333 
+L 71.733733 397.596168 
+L 74.484745 397.596168 
+L 74.484745 414.667333 
+L 71.733733 414.667333 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_237">
+    <path clip-path="url(#p0bcf983b8f)" d="M 74.484745 414.667333 
+L 74.484745 397.596168 
+L 77.235756 397.596168 
+L 77.235756 414.667333 
+L 74.484745 414.667333 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_238">
+    <path clip-path="url(#p0bcf983b8f)" d="M 77.235756 414.667333 
+L 77.235756 397.596168 
+L 79.986768 397.596168 
+L 79.986768 414.667333 
+L 77.235756 414.667333 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_239">
+    <path clip-path="url(#p0bcf983b8f)" d="M 79.986768 414.667333 
+L 79.986768 397.596168 
+L 82.737779 397.596168 
+L 82.737779 414.667333 
+L 79.986768 414.667333 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_240">
+    <path clip-path="url(#p0bcf983b8f)" d="M 99.243848 390.279954 
+L 99.243848 373.20879 
+L 101.994859 373.20879 
+L 101.994859 390.279954 
+L 99.243848 390.279954 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_241">
+    <path clip-path="url(#p0bcf983b8f)" d="M 101.994859 414.667333 
+L 101.994859 397.596168 
+L 104.745871 397.596168 
+L 104.745871 414.667333 
+L 101.994859 414.667333 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_242">
+    <path clip-path="url(#p0bcf983b8f)" d="M 104.745871 414.667333 
+L 104.745871 397.596168 
+L 107.496882 397.596168 
+L 107.496882 414.667333 
+L 104.745871 414.667333 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_243">
+    <path clip-path="url(#p0bcf983b8f)" d="M 107.496882 414.667333 
+L 107.496882 397.596168 
+L 110.247893 397.596168 
+L 110.247893 414.667333 
+L 107.496882 414.667333 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_244">
+    <path clip-path="url(#p0bcf983b8f)" d="M 110.247893 390.279954 
+L 110.247893 373.20879 
+L 112.998905 373.20879 
+L 112.998905 390.279954 
+L 110.247893 390.279954 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_245">
+    <path clip-path="url(#p0bcf983b8f)" d="M 112.998905 414.667333 
+L 112.998905 397.596168 
+L 115.749916 397.596168 
+L 115.749916 414.667333 
+L 112.998905 414.667333 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_246">
+    <path clip-path="url(#p0bcf983b8f)" d="M 115.749916 414.667333 
+L 115.749916 397.596168 
+L 118.500928 397.596168 
+L 118.500928 414.667333 
+L 115.749916 414.667333 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_247">
+    <path clip-path="url(#p0bcf983b8f)" d="M 118.500928 414.667333 
+L 118.500928 397.596168 
+L 121.251939 397.596168 
+L 121.251939 414.667333 
+L 118.500928 414.667333 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_248">
+    <path clip-path="url(#p0bcf983b8f)" d="M 121.251939 390.279954 
+L 121.251939 373.20879 
+L 124.002951 373.20879 
+L 124.002951 390.279954 
+L 121.251939 390.279954 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_249">
+    <path clip-path="url(#p0bcf983b8f)" d="M 124.002951 414.667333 
+L 124.002951 397.596168 
+L 126.753962 397.596168 
+L 126.753962 414.667333 
+L 124.002951 414.667333 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_250">
+    <path clip-path="url(#p0bcf983b8f)" d="M 126.753962 414.667333 
+L 126.753962 397.596168 
+L 129.504973 397.596168 
+L 129.504973 414.667333 
+L 126.753962 414.667333 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_251">
+    <path clip-path="url(#p0bcf983b8f)" d="M 129.504973 414.667333 
+L 129.504973 397.596168 
+L 132.255985 397.596168 
+L 132.255985 414.667333 
+L 129.504973 414.667333 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_252">
+    <path clip-path="url(#p0bcf983b8f)" d="M 132.255985 390.279954 
+L 132.255985 373.20879 
+L 135.006996 373.20879 
+L 135.006996 390.279954 
+L 132.255985 390.279954 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_253">
+    <path clip-path="url(#p0bcf983b8f)" d="M 135.006996 414.667333 
+L 135.006996 397.596168 
+L 137.758008 397.596168 
+L 137.758008 414.667333 
+L 135.006996 414.667333 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_254">
+    <path clip-path="url(#p0bcf983b8f)" d="M 137.758008 414.667333 
+L 137.758008 397.596168 
+L 140.509019 397.596168 
+L 140.509019 414.667333 
+L 137.758008 414.667333 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_255">
+    <path clip-path="url(#p0bcf983b8f)" d="M 140.509019 414.667333 
+L 140.509019 397.596168 
+L 143.260031 397.596168 
+L 143.260031 414.667333 
+L 140.509019 414.667333 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_256">
+    <path clip-path="url(#p0bcf983b8f)" d="M 143.260031 390.279954 
+L 143.260031 373.20879 
+L 146.011042 373.20879 
+L 146.011042 390.279954 
+L 143.260031 390.279954 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_257">
+    <path clip-path="url(#p0bcf983b8f)" d="M 146.011042 414.667333 
+L 146.011042 397.596168 
+L 148.762054 397.596168 
+L 148.762054 414.667333 
+L 146.011042 414.667333 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_258">
+    <path clip-path="url(#p0bcf983b8f)" d="M 148.762054 414.667333 
+L 148.762054 397.596168 
+L 151.513065 397.596168 
+L 151.513065 414.667333 
+L 148.762054 414.667333 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_259">
+    <path clip-path="url(#p0bcf983b8f)" d="M 151.513065 414.667333 
+L 151.513065 397.596168 
+L 154.264076 397.596168 
+L 154.264076 414.667333 
+L 151.513065 414.667333 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_260">
+    <path clip-path="url(#p0bcf983b8f)" d="M 154.264076 390.279954 
+L 154.264076 373.20879 
+L 157.015088 373.20879 
+L 157.015088 390.279954 
+L 154.264076 390.279954 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_261">
+    <path clip-path="url(#p0bcf983b8f)" d="M 157.015088 414.667333 
+L 157.015088 397.596168 
+L 159.766099 397.596168 
+L 159.766099 414.667333 
+L 157.015088 414.667333 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_262">
+    <path clip-path="url(#p0bcf983b8f)" d="M 159.766099 414.667333 
+L 159.766099 397.596168 
+L 162.517111 397.596168 
+L 162.517111 414.667333 
+L 159.766099 414.667333 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_263">
+    <path clip-path="url(#p0bcf983b8f)" d="M 162.517111 414.667333 
+L 162.517111 397.596168 
+L 165.268122 397.596168 
+L 165.268122 414.667333 
+L 162.517111 414.667333 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_264">
+    <path clip-path="url(#p0bcf983b8f)" d="M 165.268122 390.279954 
+L 165.268122 373.20879 
+L 168.019134 373.20879 
+L 168.019134 390.279954 
+L 165.268122 390.279954 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_265">
+    <path clip-path="url(#p0bcf983b8f)" d="M 168.019134 414.667333 
+L 168.019134 397.596168 
+L 170.770145 397.596168 
+L 170.770145 414.667333 
+L 168.019134 414.667333 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_266">
+    <path clip-path="url(#p0bcf983b8f)" d="M 170.770145 414.667333 
+L 170.770145 397.596168 
+L 173.521157 397.596168 
+L 173.521157 414.667333 
+L 170.770145 414.667333 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_267">
+    <path clip-path="url(#p0bcf983b8f)" d="M 173.521157 414.667333 
+L 173.521157 397.596168 
+L 176.272168 397.596168 
+L 176.272168 414.667333 
+L 173.521157 414.667333 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_268">
+    <path clip-path="url(#p0bcf983b8f)" d="M 176.272168 390.279954 
+L 176.272168 373.20879 
+L 179.023179 373.20879 
+L 179.023179 390.279954 
+L 176.272168 390.279954 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_269">
+    <path clip-path="url(#p0bcf983b8f)" d="M 179.023179 414.667333 
+L 179.023179 397.596168 
+L 181.774191 397.596168 
+L 181.774191 414.667333 
+L 179.023179 414.667333 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_270">
+    <path clip-path="url(#p0bcf983b8f)" d="M 181.774191 414.667333 
+L 181.774191 397.596168 
+L 184.525202 397.596168 
+L 184.525202 414.667333 
+L 181.774191 414.667333 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_271">
+    <path clip-path="url(#p0bcf983b8f)" d="M 184.525202 414.667333 
+L 184.525202 397.596168 
+L 187.276214 397.596168 
+L 187.276214 414.667333 
+L 184.525202 414.667333 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_272">
+    <path clip-path="url(#p0bcf983b8f)" d="M 187.276214 390.279954 
+L 187.276214 373.20879 
+L 190.027225 373.20879 
+L 190.027225 390.279954 
+L 187.276214 390.279954 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_273">
+    <path clip-path="url(#p0bcf983b8f)" d="M 190.027225 414.667333 
+L 190.027225 397.596168 
+L 192.778237 397.596168 
+L 192.778237 414.667333 
+L 190.027225 414.667333 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_274">
+    <path clip-path="url(#p0bcf983b8f)" d="M 192.778237 414.667333 
+L 192.778237 397.596168 
+L 195.529248 397.596168 
+L 195.529248 414.667333 
+L 192.778237 414.667333 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_275">
+    <path clip-path="url(#p0bcf983b8f)" d="M 195.529248 414.667333 
+L 195.529248 397.596168 
+L 198.280259 397.596168 
+L 198.280259 414.667333 
+L 195.529248 414.667333 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_276">
+    <path clip-path="url(#p0bcf983b8f)" d="M 198.280259 390.279954 
+L 198.280259 373.20879 
+L 201.031271 373.20879 
+L 201.031271 390.279954 
+L 198.280259 390.279954 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_277">
+    <path clip-path="url(#p0bcf983b8f)" d="M 201.031271 414.667333 
+L 201.031271 397.596168 
+L 203.782282 397.596168 
+L 203.782282 414.667333 
+L 201.031271 414.667333 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_278">
+    <path clip-path="url(#p0bcf983b8f)" d="M 203.782282 414.667333 
+L 203.782282 397.596168 
+L 206.533294 397.596168 
+L 206.533294 414.667333 
+L 203.782282 414.667333 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_279">
+    <path clip-path="url(#p0bcf983b8f)" d="M 206.533294 414.667333 
+L 206.533294 397.596168 
+L 209.284305 397.596168 
+L 209.284305 414.667333 
+L 206.533294 414.667333 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_280">
+    <path clip-path="url(#p0bcf983b8f)" d="M 209.284305 390.279954 
+L 209.284305 373.20879 
+L 212.035317 373.20879 
+L 212.035317 390.279954 
+L 209.284305 390.279954 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_281">
+    <path clip-path="url(#p0bcf983b8f)" d="M 212.035317 414.667333 
+L 212.035317 397.596168 
+L 214.786328 397.596168 
+L 214.786328 414.667333 
+L 212.035317 414.667333 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_282">
+    <path clip-path="url(#p0bcf983b8f)" d="M 214.786328 414.667333 
+L 214.786328 397.596168 
+L 217.53734 397.596168 
+L 217.53734 414.667333 
+L 214.786328 414.667333 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_283">
+    <path clip-path="url(#p0bcf983b8f)" d="M 217.53734 414.667333 
+L 217.53734 397.596168 
+L 220.288351 397.596168 
+L 220.288351 414.667333 
+L 217.53734 414.667333 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_284">
+    <path clip-path="url(#p0bcf983b8f)" d="M 220.288351 390.279954 
+L 220.288351 373.20879 
+L 223.039362 373.20879 
+L 223.039362 390.279954 
+L 220.288351 390.279954 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_285">
+    <path clip-path="url(#p0bcf983b8f)" d="M 223.039362 414.667333 
+L 223.039362 397.596168 
+L 225.790374 397.596168 
+L 225.790374 414.667333 
+L 223.039362 414.667333 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_286">
+    <path clip-path="url(#p0bcf983b8f)" d="M 225.790374 414.667333 
+L 225.790374 397.596168 
+L 228.541385 397.596168 
+L 228.541385 414.667333 
+L 225.790374 414.667333 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_287">
+    <path clip-path="url(#p0bcf983b8f)" d="M 228.541385 414.667333 
+L 228.541385 397.596168 
+L 231.292397 397.596168 
+L 231.292397 414.667333 
+L 228.541385 414.667333 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_288">
+    <path clip-path="url(#p0bcf983b8f)" d="M 231.292397 390.279954 
+L 231.292397 373.20879 
+L 234.043408 373.20879 
+L 234.043408 390.279954 
+L 231.292397 390.279954 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_289">
+    <path clip-path="url(#p0bcf983b8f)" d="M 234.043408 414.667333 
+L 234.043408 397.596168 
+L 236.79442 397.596168 
+L 236.79442 414.667333 
+L 234.043408 414.667333 
+z
+" style="fill:#2a78d6;"/>
+   </g>
+   <g id="BrokenBarHCollection_290">
+    <path clip-path="url(#p0bcf983b8f)" d="M 242.296443 390.279954 
+L 242.296443 373.20879 
+L 245.047454 373.20879 
+L 245.047454 390.279954 
+L 242.296443 390.279954 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_291">
+    <path clip-path="url(#p0bcf983b8f)" d="M 245.047454 414.667333 
+L 245.047454 397.596168 
+L 247.798465 397.596168 
+L 247.798465 414.667333 
+L 245.047454 414.667333 
+z
+" style="fill:#eb6834;"/>
+   </g>
+   <g id="BrokenBarHCollection_292">
+    <path clip-path="url(#p0bcf983b8f)" d="M 253.300488 390.279954 
+L 253.300488 373.20879 
+L 256.0515 373.20879 
+L 256.0515 390.279954 
+L 253.300488 390.279954 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_293">
+    <path clip-path="url(#p0bcf983b8f)" d="M 256.0515 414.667333 
+L 256.0515 397.596168 
+L 258.802511 397.596168 
+L 258.802511 414.667333 
+L 256.0515 414.667333 
+z
+" style="fill:#1baf7a;"/>
+   </g>
+   <g id="BrokenBarHCollection_294">
+    <path clip-path="url(#p0bcf983b8f)" d="M 264.304534 390.279954 
+L 264.304534 373.20879 
+L 267.055545 373.20879 
+L 267.055545 390.279954 
+L 264.304534 390.279954 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="BrokenBarHCollection_295">
+    <path clip-path="url(#p0bcf983b8f)" d="M 267.055545 414.667333 
+L 267.055545 397.596168 
+L 269.806557 397.596168 
+L 269.806557 414.667333 
+L 267.055545 414.667333 
+z
+" style="fill:#eda100;"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_13">
+     <g id="line2d_22">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="60.729688" xlink:href="#m1afbcda2a7" y="420.764178"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 60.729688, 435.362615)" x="60.729688" y="435.362615">0</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_23">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="198.280259" xlink:href="#m1afbcda2a7" y="420.764178"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 198.280259, 435.362615)" x="198.280259" y="435.362615">50</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_24">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="335.830831" xlink:href="#m1afbcda2a7" y="420.764178"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 335.830831, 435.362615)" x="335.830831" y="435.362615">100</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_25">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="473.381403" xlink:href="#m1afbcda2a7" y="420.764178"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 473.381403, 435.362615)" x="473.381403" y="435.362615">150</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_26">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="610.931975" xlink:href="#m1afbcda2a7" y="420.764178"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 610.931975, 435.362615)" x="610.931975" y="435.362615">200</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_27">
+      <g>
+       <use style="fill:#52514e;stroke:#52514e;stroke-width:0.8;" x="748.482547" xlink:href="#m1afbcda2a7" y="420.764178"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 748.482547, 435.362615)" x="748.482547" y="435.362615">250</text>
+     </g>
+    </g>
+    <g id="text_20">
+     <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 455.114688, 449.04074)" x="455.114688" y="449.04074">time (issue slots)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_8">
+     <g id="line2d_28"/>
+     <g id="text_21">
+      <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:end;" transform="rotate(-0, 57.229688, 287.994077)" x="57.229688" y="287.994077">SG0</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_29"/>
+     <g id="text_22">
+      <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:end;" transform="rotate(-0, 57.229688, 312.381455)" x="57.229688" y="312.381455">SG1</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_30"/>
+     <g id="text_23">
+      <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:end;" transform="rotate(-0, 57.229688, 336.768834)" x="57.229688" y="336.768834">SG2</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_31"/>
+     <g id="text_24">
+      <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:end;" transform="rotate(-0, 57.229688, 361.156212)" x="57.229688" y="361.156212">SG3</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_32"/>
+     <g id="text_25">
+      <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:end;" transform="rotate(-0, 57.229688, 385.543591)" x="57.229688" y="385.543591">ALU</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_33"/>
+     <g id="text_26">
+      <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:end;" transform="rotate(-0, 57.229688, 409.930969)" x="57.229688" y="409.930969">load/store</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_34">
+    <path clip-path="url(#p0bcf983b8f)" d="M 269.806557 420.764178 
+L 269.806557 269.562431 
+" style="fill:none;stroke:#52514e;stroke-dasharray:3,3;stroke-dashoffset:0;"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 60.729688 420.764178 
+L 849.499688 420.764178 
+" style="fill:none;stroke:#52514e;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="text_27">
+    <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 275.30858, 286.678295)" x="275.30858" y="286.678295">done at 76</text>
+   </g>
+   <g id="text_28">
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10px;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 60.729688, 263.562431)" x="60.729688" y="263.562431">4 simdgroups, chunk = 128 (4 iterations each): issuing 84% of slots (ALU 21%, load/store 63%)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p06e319d838">
+   <rect height="75.600873" width="788.77" x="60.729688" y="36.720393"/>
+  </clipPath>
+  <clipPath id="p034fa63480">
+   <rect height="100.801164" width="788.77" x="60.729688" y="140.541266"/>
+  </clipPath>
+  <clipPath id="p0bcf983b8f">
+   <rect height="151.201747" width="788.77" x="60.729688" y="269.562431"/>
+  </clipPath>
+ </defs>
+</svg>
