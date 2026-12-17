@@ -82,3 +82,4 @@ exclude:
   - README.md
   - CNAME
   - docs
+  - assets/gpu-latency-hiding  # figure-generating scripts, not site content
