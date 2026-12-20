@@ -1,15 +1,8 @@
 ---
-layout: page
-title: About
 permalink: /about/
 ---
-
-Some information about you!
-
-### More Information
-
-A place to include any other types of information that you'd like to include about yourself.
-
-### Contact me
-
-[email@domain.com](mailto:email@domain.com)
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Redirecting</title>
+<meta http-equiv="refresh" content="0; url={{ site.baseurl }}/">
+<link rel="canonical" href="{{ site.baseurl }}/"></head>
+<body><a href="{{ site.baseurl }}/">Continue to the home page</a></body></html>
