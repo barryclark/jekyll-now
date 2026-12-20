@@ -11,9 +11,9 @@ Resize in windows to "large (1920x1080)", upload via git. Leave original filenam
 
 # Gifs
 
-Use ffmpeg exe in same directory as file to convert named `input.mp4`
+Use ffmpeg in C:\Program Files as file to convert named `input.mp4`. "&" needed for powershell.
 
-`.\ffmpeg.exe -ss 9 -t 8 -i input.mp4 -vf "fps=25,scale=500:-1:flags=lanczos,crop=500:650:0:0,split[s0][s1];[s0]palettegen=max_colors=48[p];[s1][p]paletteuse=dither=bayer" -loop 0 output.gif
+`& 'C:\Program Files\ffmpeg.exe' -ss 9 -t 8 -i input.mp4 -vf "fps=25,scale=500:-1:flags=lanczos,crop=500:650:0:0,split[s0][s1];[s0]palettegen=max_colors=48[p];[s1][p]paletteuse=dither=bayer" -loop 0 output.gif
 `
 
 Produces `output.gif` in same directory
