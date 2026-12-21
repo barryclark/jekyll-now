@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with matplotlib (https://matplotlib.org/) -->
+<svg height="371.560993pt" version="1.1" viewBox="0 0 543.423582 371.560993" width="543.423582pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+*{stroke-linecap:butt;stroke-linejoin:round;}
+  </style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 371.560993 
+L 543.423582 371.560993 
+L 543.423582 -0 
+L 0 -0 
+z
+" style="fill:#fcfcfb;"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path clip-path="url(#p16ffe8008b)" d="M 12.463916 177.993508 
+L 138.797906 177.993508 
+L 138.797906 346.438827 
+L 12.463916 346.438827 
+z
+" style="fill:#fcfcfb;stroke:#b8b7b2;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_3">
+    <path clip-path="url(#p16ffe8008b)" d="M 157.221613 33.235811 
+L 325.666933 33.235811 
+L 325.666933 159.569801 
+L 157.221613 159.569801 
+z
+" style="fill:#fcfcfb;stroke:#b8b7b2;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_4">
+    <path clip-path="url(#p16ffe8008b)" d="M 157.221613 177.993508 
+L 325.666933 177.993508 
+L 325.666933 346.438827 
+L 157.221613 346.438827 
+z
+" style="fill:#fcfcfb;stroke:#b8b7b2;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_5">
+    <path clip-path="url(#p16ffe8008b)" d="M 12.463916 220.104838 
+L 138.797906 220.104838 
+L 138.797906 262.216168 
+L 12.463916 262.216168 
+z
+" style="fill:#f0efec;stroke:#b8b7b2;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_6">
+    <path clip-path="url(#p16ffe8008b)" d="M 241.444273 33.235811 
+L 283.555603 33.235811 
+L 283.555603 159.569801 
+L 241.444273 159.569801 
+z
+" style="fill:#f0efec;stroke:#b8b7b2;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_7">
+    <path clip-path="url(#p16ffe8008b)" d="M 54.575246 220.104838 
+L 75.630911 220.104838 
+L 75.630911 262.216168 
+L 54.575246 262.216168 
+z
+" style="fill:#b8b7b2;stroke:#52514e;stroke-linejoin:miter;"/>
+   </g>
+   <g id="patch_8">
+    <path clip-path="url(#p16ffe8008b)" d="M 241.444273 75.347141 
+L 283.555603 75.347141 
+L 283.555603 96.402806 
+L 241.444273 96.402806 
+z
+" style="fill:#b8b7b2;stroke:#52514e;stroke-linejoin:miter;"/>
+   </g>
+   <g id="patch_9">
+    <path clip-path="url(#p16ffe8008b)" d="M 241.444273 220.104838 
+L 262.499938 220.104838 
+L 262.499938 241.160503 
+L 241.444273 241.160503 
+z
+" style="fill:#2a78d6;stroke:#fcfcfb;stroke-linejoin:miter;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_10">
+    <path clip-path="url(#p16ffe8008b)" d="M 262.499938 220.104838 
+L 283.555603 220.104838 
+L 283.555603 241.160503 
+L 262.499938 241.160503 
+z
+" style="fill:#eb6834;stroke:#fcfcfb;stroke-linejoin:miter;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_11">
+    <path clip-path="url(#p16ffe8008b)" d="M 241.444273 241.160503 
+L 262.499938 241.160503 
+L 262.499938 262.216168 
+L 241.444273 262.216168 
+z
+" style="fill:#1baf7a;stroke:#fcfcfb;stroke-linejoin:miter;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_12">
+    <path clip-path="url(#p16ffe8008b)" d="M 262.499938 241.160503 
+L 283.555603 241.160503 
+L 283.555603 262.216168 
+L 262.499938 262.216168 
+z
+" style="fill:#eda100;stroke:#fcfcfb;stroke-linejoin:miter;stroke-width:1.5;"/>
+   </g>
+   <g id="text_1">
+    <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 75.630911, 362.489275)" x="75.630911" y="362.489275">X  (T × D)</text>
+   </g>
+   <g id="text_2">
+    <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 333.562807, 98.886244)" x="333.562807" y="98.886244">W  (D × F)</text>
+   </g>
+   <g id="text_3">
+    <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 333.562807, 264.699605)" x="333.562807" y="264.699605">Y  (T × F)</text>
+   </g>
+   <g id="text_4">
+    <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 101.950492, 217.324359)" x="101.950492" y="217.324359">d₀</text>
+   </g>
+   <g id="text_5">
+    <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 236.180356, 130.87696)" x="236.180356" y="130.87696">d₀</text>
+   </g>
+   <g id="text_6">
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:10.5px;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 12.463916, 15.178359)" x="12.463916" y="15.178359">Tiled GEMM: one threadgroup computes a 32 × 32 tile of Y</text>
+   </g>
+   <g id="text_7">
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;" transform="translate(38.219739 276.950636)">Xs: loaded once;</text>
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;" transform="translate(25.173958 287.028667)">each 16 × 16 chunk is</text>
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;" transform="translate(26.578802 297.106698)">read by 2 simdgroups</text>
+   </g>
+   <g id="text_8">
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;" transform="translate(333.562807 124.297065)">Ws: loaded once;</text>
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;" transform="translate(333.562807 134.375096)">each 16 × 16 chunk is</text>
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;" transform="translate(333.562807 144.453127)">read by 2 simdgroups</text>
+   </g>
+   <g id="text_9">
+    <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 349.354556, 325.234642)" x="349.354556" y="325.234642">strip this threadgroup walks over</text>
+   </g>
+   <g id="text_10">
+    <text style="fill:#52514e;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:9px;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 349.354556, 341.026391)" x="349.354556" y="341.026391">current d₀ slab (in threadgroup memory)</text>
+   </g>
+   <g id="line2d_1">
+    <path clip-path="url(#p16ffe8008b)" d="M 54.575246 241.160503 
+L 75.630911 241.160503 
+" style="fill:none;stroke:#52514e;stroke-dasharray:2,2;stroke-dashoffset:0;"/>
+   </g>
+   <g id="line2d_2">
+    <path clip-path="url(#p16ffe8008b)" d="M 262.499938 75.347141 
+L 262.499938 96.402806 
+" style="fill:none;stroke:#52514e;stroke-dasharray:2,2;stroke-dashoffset:0;"/>
+   </g>
+   <g id="patch_13">
+    <path clip-path="url(#p16ffe8008b)" d="M 80.265111 214.840921 
+Q 88.79403 214.840921 96.204915 214.840921 
+" style="fill:none;stroke:#52514e;stroke-linecap:round;"/>
+    <path clip-path="url(#p16ffe8008b)" d="M 92.204915 212.840921 
+L 96.204915 214.840921 
+L 92.204915 216.840921 
+L 92.204915 212.840921 
+z
+" style="fill:#52514e;stroke:#52514e;stroke-linecap:round;"/>
+   </g>
+   <g id="patch_14">
+    <path clip-path="url(#p16ffe8008b)" d="M 236.180356 101.037006 
+Q 236.180356 109.565925 236.180356 116.97681 
+" style="fill:none;stroke:#52514e;stroke-linecap:round;"/>
+    <path clip-path="url(#p16ffe8008b)" d="M 238.180356 112.97681 
+L 236.180356 116.97681 
+L 234.180356 112.97681 
+L 238.180356 112.97681 
+z
+" style="fill:#52514e;stroke:#52514e;stroke-linecap:round;"/>
+   </g>
+   <g id="patch_15">
+    <path clip-path="url(#p16ffe8008b)" d="M 333.562807 317.487288 
+L 344.090639 317.487288 
+L 344.090639 328.015121 
+L 333.562807 328.015121 
+z
+" style="fill:#f0efec;stroke:#52514e;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_16">
+    <path clip-path="url(#p16ffe8008b)" d="M 333.562807 333.279037 
+L 344.090639 333.279037 
+L 344.090639 343.806869 
+L 333.562807 343.806869 
+z
+" style="fill:#b8b7b2;stroke:#52514e;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="text_11">
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:8px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 251.972105, 232.84017)" x="251.972105" y="232.84017">SG0</text>
+   </g>
+   <g id="text_12">
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:8px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 273.02777, 232.84017)" x="273.02777" y="232.84017">SG1</text>
+   </g>
+   <g id="text_13">
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:8px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 251.972105, 253.895835)" x="251.972105" y="253.895835">SG2</text>
+   </g>
+   <g id="text_14">
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:8px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 273.02777, 253.895835)" x="273.02777" y="253.895835">SG3</text>
+   </g>
+   <g id="text_15">
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:7px;font-style:normal;font-weight:normal;" transform="translate(57.942297 228.910944)">SG0</text>
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:7px;font-style:normal;font-weight:normal;" transform="translate(57.942297 236.217522)">SG1</text>
+   </g>
+   <g id="text_16">
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:7px;font-style:normal;font-weight:normal;" transform="translate(57.942297 249.966609)">SG2</text>
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:7px;font-style:normal;font-weight:normal;" transform="translate(57.942297 257.273187)">SG3</text>
+   </g>
+   <g id="text_17">
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:7px;font-style:normal;font-weight:normal;" transform="translate(244.811324 84.153247)">SG0</text>
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:7px;font-style:normal;font-weight:normal;" transform="translate(244.811324 91.459825)">SG2</text>
+   </g>
+   <g id="text_18">
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:7px;font-style:normal;font-weight:normal;" transform="translate(265.866989 84.153247)">SG1</text>
+    <text style="fill:#0b0b0b;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;font-size:7px;font-style:normal;font-weight:normal;" transform="translate(265.866989 91.459825)">SG3</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p16ffe8008b">
+   <rect height="350.05043" width="529.023582" x="7.2" y="12.180146"/>
+  </clipPath>
+ </defs>
+</svg>
