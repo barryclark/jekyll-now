@@ -92,3 +92,53 @@ pre code {
   .gp { color: var(--hl-comment); }
   .err { color: inherit; background: none; }
 }
+
+//
+// Tabbed code groups (built by site.js from adjacent ```python + ```cpp blocks)
+//
+
+.code-tabs {
+  margin: 1.2em 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--code-bg);
+  overflow: hidden;
+
+  // The group draws the frame and the tab bar replaces the per-block language label.
+  div.highlighter-rouge {
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+
+    &[data-lang]::before { display: none; }
+  }
+}
+
+.code-tabs-bar {
+  display: flex;
+  background: var(--code-tab-bg);
+  border-bottom: 1px solid var(--line);
+}
+
+.code-tab {
+  padding: 4px 14px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  background: none;
+  color: var(--muted);
+  font: 12px/1.6 var(--font-mono);
+  cursor: pointer;
+
+  &:hover { color: var(--fg); }
+
+  &[aria-selected="true"] {
+    color: var(--fg);
+    border-bottom-color: var(--accent);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -2px;
+  }
+}
