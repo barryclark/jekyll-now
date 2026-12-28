@@ -4,39 +4,94 @@ title: Press kit
 permalink: press.html
 category: about
 ---
-<div class="content-container about">
+<style>
+.pk { max-width: 980px; margin: 0 auto; }
+.pk h2 { margin-top: 2.2em; padding-bottom: .3em; border-bottom: 1px solid rgba(255,255,255,.15); }
+.pk-hero { display: flex; gap: 2em; align-items: flex-start; flex-wrap: wrap; }
+.pk-hero > a img { width: 300px; max-width: 100%; display: block; border-radius: 4px; }
+.pk-hero-text { flex: 1; min-width: 280px; }
+.pk-tag { font-size: 1.25em; margin: 0 0 .8em; }
+.pk-btns { display: flex; gap: .8em; flex-wrap: wrap; margin-top: 1.2em; }
+.pk-btn { display: inline-block; padding: .6em 1.1em; border: 1px solid currentColor; border-radius: 4px; text-decoration: none; }
+.pk-facts { display: grid; grid-template-columns: max-content 1fr; gap: .45em 1.4em; margin: 0; }
+.pk-facts dt { font-weight: bold; color: #fff; }
+.pk-facts dd { margin: 0; color: #ddd; }
+.pk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8em; }
+.pk-art { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 600px) { .pk-grid { grid-template-columns: repeat(2, 1fr); } }
+.pk-grid img { width: 100%; height: 260px; object-fit: cover; display: block; border-radius: 4px; }
+.pk-art figure { margin: 0; }
+.pk-art img { height: auto; aspect-ratio: 1; }
+.pk-art figcaption { font-size: .9em; margin-top: .3em; color: #ddd; }
+.pk-note { font-size: 1em; color: #ccc; }
+.pk iframe { border: 0; border-radius: 12px; width: 100%; }
+</style>
+<div class="content-container about pk">
     <h1>Press kit</h1>
-    <p><strong>Taylor J Hawkins</strong>: alternative nylon guitar, where classical guitar meets metal.</p>
 
-    <h2>Short bio</h2>
-    <p>
-        Taylor J Hawkins is a guitarist, singer and composer from Portland, Oregon. He writes heavy, melodic songs for nylon-string classical guitar and notates much of his music. Since 2021 he has released albums, EPs and a run of singles, most recently <em>Liturgical</em> (2026), a set of instrumental chamber pieces.
-    </p>
+    <div class="pk-hero">
+        <a href="/assets/img/press/taylor-j-hawkins-live-1.jpg"><img src="/assets/img/press/taylor-j-hawkins-live-1-sm.jpg" alt="Taylor J Hawkins singing and playing nylon guitar, close-up"></a>
+        <div class="pk-hero-text">
+            <p class="pk-tag"><strong>Taylor J Hawkins</strong>: alternative nylon guitar, where classical guitar meets metal.</p>
+            <p>Taylor J Hawkins is a guitarist, singer and composer from Portland, Oregon. He writes heavy, melodic songs for nylon-string classical guitar and notates much of his music. Since 2021 he has released albums, EPs and a run of singles, most recently <em>Liturgical</em> (2026), a set of instrumental chamber pieces.</p>
+            <p><strong>Press, radio and booking:</strong> <a href="mailto:admin@taylorjhawkins.com">admin@taylorjhawkins.com</a></p>
+            <div class="pk-btns">
+                <a class="pk-btn" href="/assets/press/taylor-j-hawkins-press-kit.zip">Download press kit (ZIP: photos, covers, bios)</a>
+                <a class="pk-btn" href="https://open.spotify.com/album/36RXBgFGylsWNQcnPbg19N">Listen on Spotify</a>
+            </div>
+        </div>
+    </div>
 
-    <h2>Longer bio</h2>
+    <h2>Listen</h2>
+    <iframe src="https://open.spotify.com/embed/album/36RXBgFGylsWNQcnPbg19N" height="352" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Anathema on Spotify"></iframe>
     <p>
-        Taylor J Hawkins plays alternative music on nylon-string classical guitar, drawing on progressive and alternative metal, classical guitar and chamber music. He is a one-person show: many songs start as a score in MuseScore before he records, sings, mixes and masters them in his home studio, with a microphone he soldered together from a parts kit.
-        <br><br>
-        His 2024 album <em>Anathema</em> set nylon-string guitar against prog-metal drive on songs like "Serpentine", "Theophanum" and the title track. <em>Liturgical</em> (2026) turned to chamber writing: "Imaginarium" for four classical guitars, and "A Boschian Descent" for viola, piano, two classical guitars and bass.
-        <br><br>
-        He publishes his scores and guitar tabs on Patreon, and posts score videos on YouTube.
+        <a href="https://open.spotify.com/album/1ApwtOb8KuSUfj0brgeddl">Liturgical on Spotify</a> ·
+        <a href="https://taylorjhawkins.bandcamp.com">Bandcamp</a> ·
+        <a href="https://www.youtube.com/@taylorjhawkins">YouTube</a> ·
+        <a href="https://www.instagram.com/thetaylorjhawkins">Instagram</a> ·
+        <a href="https://www.tiktok.com/@taylorjhawkins">TikTok</a> ·
+        <a href="https://www.patreon.com/taylorjhawkins">Scores and tabs (Patreon)</a> ·
+        <a href="https://taylor-j-hawkins.kit.com/af38fe3845">Free score by email</a>
     </p>
 
     <h2>Fast facts</h2>
-    <ul>
-        <li><strong>Genre:</strong> alternative / progressive metal / classical crossover, on nylon-string guitar</li>
-        <li><strong>For fans of:</strong> Opeth, Rodrigo y Gabriela, Polyphia, Steven Wilson</li>
-        <li><strong>Inspired by:</strong> Soen, TOOL, Opeth, Pink Floyd, The White Buffalo, Witchcraft</li>
-        <li><strong>Latest release:</strong> <em>Liturgical</em> (album, October 10, 2026)</li>
-        <li><strong>Featured album:</strong> <em>Anathema</em> (2024): Serpentine, Magnolia, Mourning After You, Mozaic, Anathema, Theophanum, plus instrumental versions of Anathema and Theophanum</li>
-        <li><strong>Self-produced:</strong> written, notated, performed, recorded and mixed by Taylor J Hawkins</li>
-    </ul>
+    <dl class="pk-facts">
+        <dt>Genre</dt><dd>Alternative / progressive metal / classical crossover, on nylon-string guitar</dd>
+        <dt>For fans of</dt><dd>Opeth, Rodrigo y Gabriela, Polyphia, Steven Wilson</dd>
+        <dt>Inspired by</dt><dd>Soen, TOOL, Opeth, Pink Floyd, The White Buffalo, Witchcraft</dd>
+        <dt>Latest release</dt><dd><em>Liturgical</em> (album, October 10, 2026)</dd>
+        <dt>Featured album</dt><dd><em>Anathema</em> (2024): Serpentine, Magnolia, Mourning After You, Mozaic, Anathema, Theophanum, plus instrumental versions of Anathema and Theophanum</dd>
+        <dt>Suggested tracks</dt><dd>Heavy: Theophanum, Anathema, Entombed. Classical guitar: Imaginarium, Magnolia</dd>
+        <dt>Self-produced</dt><dd>Written, notated, performed, recorded and mixed by Taylor J Hawkins</dd>
+        <dt>Based in</dt><dd>Portland, Oregon</dd>
+    </dl>
 
-    <h2>Suggested tracks</h2>
-    <ul>
-        <li><strong>Heavy:</strong> Theophanum, Anathema, Entombed</li>
-        <li><strong>Classical guitar:</strong> Imaginarium, Magnolia</li>
-    </ul>
+    <h2>Bio</h2>
+    <p>Taylor J Hawkins plays alternative music on nylon-string classical guitar, drawing on progressive and alternative metal, classical guitar and chamber music. He is a one-person show: many songs start as a score in MuseScore before he records, sings, mixes and masters them in his home studio, with a microphone he soldered together from a parts kit.
+        <br><br>
+        His 2024 album <em>Anathema</em> set nylon-string guitar against prog-metal drive on songs like "Serpentine", "Theophanum" and the title track. <em>Liturgical</em> (2026) turned to chamber writing: "Imaginarium" for four classical guitars, and "A Boschian Descent" for viola, piano, two classical guitars and bass.
+        <br><br>
+        He publishes his scores and guitar tabs on Patreon, and posts score videos on YouTube.</p>
+
+    <h2>Press photos</h2>
+    <p class="pk-note">Photos by Derek Rathke. Credit "Photo: Derek Rathke". Click a photo for the high-resolution file.</p>
+    <div class="pk-grid">
+        <a href="/assets/img/press/taylor-j-hawkins-live-1.jpg"><img src="/assets/img/press/taylor-j-hawkins-live-1-sm.jpg" alt="Taylor J Hawkins singing and playing nylon guitar, close-up" loading="lazy"></a>
+        <a href="/assets/img/press/taylor-j-hawkins-live-4.jpg"><img src="/assets/img/press/taylor-j-hawkins-live-4-sm.jpg" alt="Taylor J Hawkins singing, close-up" loading="lazy"></a>
+        <a href="/assets/img/press/taylor-j-hawkins-live-2.jpg"><img src="/assets/img/press/taylor-j-hawkins-live-2-sm.jpg" alt="Taylor J Hawkins playing guitar at a live show" loading="lazy"></a>
+        <a href="/assets/img/press/taylor-j-hawkins-live-3.jpg"><img src="/assets/img/press/taylor-j-hawkins-live-3-sm.jpg" alt="Taylor J Hawkins on stage with nylon guitar, audience in the foreground" loading="lazy"></a>
+        <a href="/assets/img/press/taylor-j-hawkins-portrait-1.jpg"><img src="/assets/img/press/taylor-j-hawkins-portrait-1-sm.jpg" alt="Taylor J Hawkins in silhouette against city lights on the water at night" loading="lazy"></a>
+        <a href="/assets/img/press/taylor-j-hawkins-portrait-2.jpg"><img src="/assets/img/press/taylor-j-hawkins-portrait-2-sm.jpg" alt="Taylor J Hawkins at night with city lights behind" loading="lazy"></a>
+    </div>
+
+    <h2>Album art</h2>
+    <p class="pk-note">Album art by Taylor J Hawkins. Click a cover to open the full-size file.</p>
+    <div class="pk-grid pk-art">
+        <figure><a href="/assets/img/anathema-album-painting.jpg"><img src="/assets/img/anathema-album-painting.jpg" alt="Anathema (2024) cover" loading="lazy"></a><figcaption>Anathema (2024)</figcaption></figure>
+        <figure><a href="/assets/img/liturgical.png"><img src="/assets/img/liturgical.png" alt="Liturgical (2026) cover" loading="lazy"></a><figcaption>Liturgical (2026)</figcaption></figure>
+        <figure><a href="/assets/img/paintings-album.png"><img src="/assets/img/paintings-album.png" alt="Paintings (2021) cover" loading="lazy"></a><figcaption>Paintings (2021)</figcaption></figure>
+        <figure><a href="/assets/img/grief-album-full.jpg"><img src="/assets/img/grief-album-full.jpg" alt="Grief (2021) cover" loading="lazy"></a><figcaption>Grief (2021)</figcaption></figure>
+    </div>
 
     <h2>Discography</h2>
     <ul>
@@ -48,37 +103,4 @@ category: about
         <li>2021: <em>Paintings</em> (album), <em>Grief</em> (album)</li>
     </ul>
     <p>He has also released covers of Opeth ("Benighted"), Eels ("Not Ready Yet"), Danzig ("Mother") and Corrosion of Conformity ("Shelter", his most-streamed track).</p>
-
-    <h2>Listen</h2>
-    <ul>
-        <li><a href="https://open.spotify.com/album/36RXBgFGylsWNQcnPbg19N">Anathema on Spotify</a></li>
-        <li><a href="https://open.spotify.com/album/1ApwtOb8KuSUfj0brgeddl">Liturgical on Spotify</a></li>
-        <li><a href="https://taylorjhawkins.bandcamp.com">Bandcamp</a> (downloads)</li>
-        <li><a href="https://www.youtube.com/@taylorjhawkins">YouTube</a></li>
-        <li><a href="https://www.instagram.com/thetaylorjhawkins">Instagram</a> · <a href="https://www.tiktok.com/@taylorjhawkins">TikTok</a></li>
-        <li><a href="https://www.patreon.com/taylorjhawkins">Scores and tabs (Patreon)</a> · <a href="https://taylor-j-hawkins.kit.com/af38fe3845">Free score by email</a></li>
-    </ul>
-
-    <h2>Album art</h2>
-    <p>Album art by Taylor J Hawkins. Click a cover to open the full-size file.</p>
-    <p>
-        <a href="/assets/img/anathema-album-painting.jpg"><img src="/assets/img/anathema-album-painting.jpg" alt="Anathema cover" width="160"></a>
-        <a href="/assets/img/liturgical.png"><img src="/assets/img/liturgical.png" alt="Liturgical cover, a photograph by Taylor J Hawkins" width="160"></a>
-        <a href="/assets/img/paintings-album.png"><img src="/assets/img/paintings-album.png" alt="Paintings cover" width="160"></a>
-        <a href="/assets/img/grief-album-full.jpg"><img src="/assets/img/grief-album-full.jpg" alt="Grief cover" width="160"></a>
-    </p>
-
-    <h2>Press photos</h2>
-    <p>Photos by Derek Rathke. Credit "Photo: Derek Rathke". Click a photo for the high-resolution file.</p>
-    <p>
-        <a href="/assets/img/press/taylor-j-hawkins-live-1.jpg"><img src="/assets/img/press/taylor-j-hawkins-live-1-sm.jpg" alt="Taylor J Hawkins singing and playing nylon guitar, close-up" width="200" loading="lazy"></a>
-        <a href="/assets/img/press/taylor-j-hawkins-live-2.jpg"><img src="/assets/img/press/taylor-j-hawkins-live-2-sm.jpg" alt="Taylor J Hawkins playing acoustic guitar at a live show" width="200" loading="lazy"></a>
-        <a href="/assets/img/press/taylor-j-hawkins-live-3.jpg"><img src="/assets/img/press/taylor-j-hawkins-live-3-sm.jpg" alt="Taylor J Hawkins on stage with nylon guitar, audience in the foreground" width="200" loading="lazy"></a>
-        <a href="/assets/img/press/taylor-j-hawkins-live-4.jpg"><img src="/assets/img/press/taylor-j-hawkins-live-4-sm.jpg" alt="Taylor J Hawkins singing, close-up" width="200" loading="lazy"></a>
-        <a href="/assets/img/press/taylor-j-hawkins-portrait-1.jpg"><img src="/assets/img/press/taylor-j-hawkins-portrait-1-sm.jpg" alt="Taylor J Hawkins in silhouette against city lights on the water at night" width="200" loading="lazy"></a>
-        <a href="/assets/img/press/taylor-j-hawkins-portrait-2.jpg"><img src="/assets/img/press/taylor-j-hawkins-portrait-2-sm.jpg" alt="Taylor J Hawkins at night with city lights behind" width="200" loading="lazy"></a>
-    </p>
-
-    <h2>Contact</h2>
-    <p>Press, radio and booking: admin@taylorjhawkins.com</p>
 </div>
