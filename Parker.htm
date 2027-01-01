@@ -1,0 +1,161 @@
+---
+
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Parker, Kansas - New Golf Course Construction</title>
+  <meta name="description" content="New golf course construction in Parker, Linn County, Kansas, by Mid-America Golf & Landscape and SYNLawn Kansas City, featuring synthetic putting greens and tees.">
+
+  {% include headerI.html %}
+
+  <style>
+    .parker-video {
+      width: 100%;
+      max-width: 560px;
+      margin: 0 0 1rem;
+    }
+
+    .parker-video-container {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 560 / 312;
+      background-color: #f5f5f5;
+      overflow: hidden;
+    }
+
+    .parker-video-container iframe {
+      display: block;
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .parker-video figcaption {
+      font-size: 0.9em;
+      margin-top: 0.5rem;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Parker, Kansas</h1>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6 col-sm-12">
+
+        <p>A new golf development is taking shape on rural acreage near Parker, Kansas, about an hour south of the Kansas City metropolitan area. Golf construction contractor <a style="font-weight:bold" href="https://www.mid-americagolf.com/" target="_blank" rel="nofollow noopener">Mid-America Golf &amp; Landscape</a> of Lee's Summit, Missouri, led the build during the summer of 2026.</p>
+
+        <p>Waterfront construction specialist Bulletproof Pond and Lake worked on the property, including a pond liner, rock-lined spillway, waterfall and shoreline improvements using locally sourced rock. The water feature is incorporated into the design.</p>
+
+        <h2>Golf Construction - Mid-America Golf &amp; SYNLawn</h2>
+
+        <p>Mid-America Golf &amp; Landscape has been in the golf construction business since 1993, undertaking new course construction, renovation, grading, drainage, irrigation and the installation of playing surfaces. On this project, <a style="font-weight:bold" href="https://www.synlawn.com/location/kansas-city/" target="_blank" rel="nofollow noopener">SYNLawn Kansas City</a>, a specialist in synthetic turf, built the tees and greens.</p>
+
+        <p>Installing synthetic turf, specifically greens, can remove one of the most time-consuming phases of conventional golf course construction. Synthetic greens are installed following the shaping of the subgrade, drainage installation and preparation of a stable, accurately contoured base. Once installed, the turf is secured, infilled and tested for consistency. Eliminating the traditional grow-in period can remove weeks or months from the critical path of a golf construction schedule.</p>
+
+        <h2>Parker, Kansas - Location and Soils</h2>
+
+        <p>Parker is a small agricultural community in northwestern Linn County with 241 residents recorded in the 2020 census. Nearby towns include Osawatomie, Garnett and Paola, with fewer than 15,000 residents combined. The larger Kansas City suburbs of Olathe and Overland Park are approximately a 45-minute drive to the north.</p>
+
+        <p>Parker lies within the Osage Plains, where the underlying <a href="https://www.kgs.ku.edu/General/Geology/Linn/03_geol.html" target="_blank" rel="nofollow noopener">geology of Linn County</a> includes shale, limestone and sandstone. Local soils are generally finer-textured silt loam and clay-rich soils. For golf construction, drainage and base preparation are considerations for artificial putting surfaces. The specific soil profile of the Parker property has not been verified.</p>
+
+        <h2>Golf Construction Video</h2>
+
+        <figure class="parker-video">
+          <div
+            id="parker-facebook-video"
+            class="parker-video-container"
+            data-src="https://www.facebook.com/plugins/video.php?height=312&amp;href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1717204756029946%2F&amp;show_text=false&amp;width=560&amp;t=0">
+          </div>
+
+          <figcaption>
+            <a href="https://www.facebook.com/reel/1717204756029946/"
+               target="_blank"
+               rel="nofollow noopener">View the original Parker golf course construction video on Facebook</a>.
+          </figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </div>
+
+  {% include bodyFooter.html %}
+
+  <script>
+    (function () {
+      function initializeFacebookVideo() {
+        const container = document.getElementById(
+          'parker-facebook-video'
+        );
+
+        if (!container) return;
+
+        function loadVideo() {
+          if (container.dataset.loaded === 'true') return;
+
+          container.dataset.loaded = 'true';
+
+          const iframe = document.createElement('iframe');
+
+          iframe.title = 'Parker, Kansas golf course construction video';
+          iframe.width = '560';
+          iframe.height = '312';
+          iframe.loading = 'lazy';
+          iframe.allowFullscreen = true;
+
+          iframe.allow = 'autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share';
+
+          iframe.src = container.dataset.src;
+
+          container.appendChild(iframe);
+        }
+
+        function scheduleVideo() {
+          if ('requestIdleCallback' in window) {
+            window.requestIdleCallback(loadVideo, {
+              timeout: 2000
+            });
+          } else {
+            window.setTimeout(loadVideo, 200);
+          }
+        }
+
+        if ('IntersectionObserver' in window) {
+          const observer = new IntersectionObserver(
+            function (entries) {
+              if (entries[0].isIntersecting) {
+                observer.disconnect();
+                scheduleVideo();
+              }
+            },
+            {
+              rootMargin: '200px',
+              threshold: 0
+            }
+          );
+
+          observer.observe(container);
+        } else {
+          scheduleVideo();
+        }
+      }
+
+      if (document.readyState === 'complete') {
+        initializeFacebookVideo();
+      } else {
+        window.addEventListener(
+          'load',
+          initializeFacebookVideo,
+          { once: true }
+        );
+      }
+    })();
+  </script>
+
+</body>
+{% include footer.html %}
+</html>
