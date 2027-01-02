@@ -14,7 +14,7 @@ lastUpdated = "Jan 02, 2006 15:04 MST"
 
 [sidebar]
 emoji = "🍥"
-subtitle = "Software Engineer with experience working on Observability systems, K8s, Streaming/Batch Infrastructure and more at scale"
+subtitle = "Senior software engineer working on observability systems: logs, metrics, tracing, and the pipelines around them."
 
 [sidebar.avatar]
 enabled = true

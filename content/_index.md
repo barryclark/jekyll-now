@@ -1,7 +1,7 @@
 ---
 menu:
     main:
-        name: 🖋️ Blogs
+        name: Blogs
         weight: 1
         params:
             icon: home

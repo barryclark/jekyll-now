@@ -1,5 +1,5 @@
 ---
-title: 🔍 Search
+title: Search
 slug: "search"
 layout: "search"
 outputs:
@@ -7,7 +7,7 @@ outputs:
     - json
 menu:
     main:
-        weight: 3
+        weight: 4
         params: 
             icon: search
 ---
