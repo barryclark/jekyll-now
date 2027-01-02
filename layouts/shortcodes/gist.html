@@ -1,0 +1,14 @@
+{{- $user := .Get 0 -}}
+{{- $gist := .Get 1 -}}
+{{- $file := "" -}}
+{{- with .Get 2 -}}
+    {{- $file = printf "?file=%s" (. | urlquery) -}}
+{{- end -}}
+
+<script src="https://gist.github.com/{{ $user }}/{{ $gist }}.js{{ $file }}"></script>
+<noscript>
+    <p>
+        View this gist on
+        <a href="https://gist.github.com/{{ $user }}/{{ $gist }}">GitHub</a>.
+    </p>
+</noscript>

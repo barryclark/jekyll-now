@@ -1,0 +1,18 @@
+# Change baseurl before deploy
+baseURL = "https://hashimcolombowala.com" # The URL of your site.
+languageCode = "en-us"
+title = "Hashim Colombowala"
+
+# Theme i18n support
+# Available values: en, fr, id, ja, ko, pt-br, zh-cn, zh-tw, es, de, nl, it, th, el, uk, ar
+defaultContentLanguage = "en"
+
+# Set hasCJKLanguage to true if DefaultContentLanguage is in [zh-cn ja ko]
+# This will make .Summary and .WordCount behave correctly for CJK languages.
+hasCJKLanguage = false
+
+# Change it to your Disqus shortname before using
+disqusShortname = ""
+googleAnalytics = "G-QYCXB9X4HB"
+[pagination]
+pagerSize = 5
